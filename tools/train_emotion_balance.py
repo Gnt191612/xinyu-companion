@@ -19,6 +19,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--data', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--balanced', action='store_true', help='固定比较平方根加权与完整类别平衡')
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=False)
     rows = [json.loads(x) for x in args.data.read_text(encoding='utf-8-sig').splitlines() if x.strip()]
@@ -43,7 +44,8 @@ def main():
         counts = Counter(labels[filtered])
         weights = {k: min(5.0, np.sqrt(len(filtered) / (len(counts) * v))) for k, v in counts.items()}
         order = sorted(set(labels))
-        for name, weight in [('baseline', None), ('sqrt_weight', weights)]:
+        variants = [('sqrt_weight', weights), ('balanced', 'balanced')] if args.balanced else [('baseline', None), ('sqrt_weight', weights)]
+        for name, weight in variants:
             started = time.monotonic()
             model = LogisticRegression(C=4, max_iter=400, random_state=42, solver='lbfgs', class_weight=weight)
             model.fit(x, labels[filtered])
