@@ -1,0 +1,105 @@
+{
+  "说明": "CPED外部域10类诊断；保留模型原16类预测，预测到未覆盖类仍算错，不强制改成10类。不是项目16类整体得分，非完全排除预训练污染。",
+  "样本数": 465,
+  "评价类别": [
+    "anger",
+    "anxiety",
+    "disgust",
+    "fear",
+    "gratitude",
+    "joy",
+    "neutral",
+    "relaxed",
+    "sadness",
+    "surprise"
+  ],
+  "数据sha256": "32a3f6ba382fce480818e198267a4643aa38025edc93025af675fea42ac68acc",
+  "runs": {
+    "hybrid": {
+      "accuracy": 0.13548387096774195,
+      "macro_f1": 0.11772284530661008,
+      "未覆盖类预测数": 36,
+      "每类": {
+        "anger": {
+          "precision": 0.18421052631578946,
+          "recall": 0.14,
+          "f1-score": 0.1590909090909091,
+          "support": 50.0
+        },
+        "anxiety": {
+          "precision": 0.21311475409836064,
+          "recall": 0.26,
+          "f1-score": 0.23423423423423423,
+          "support": 50.0
+        },
+        "disgust": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 50.0
+        },
+        "fear": {
+          "precision": 0.125,
+          "recall": 0.02,
+          "f1-score": 0.034482758620689655,
+          "support": 50.0
+        },
+        "gratitude": {
+          "precision": 0.8571428571428571,
+          "recall": 0.4,
+          "f1-score": 0.5454545454545454,
+          "support": 15.0
+        },
+        "joy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 50.0
+        },
+        "neutral": {
+          "precision": 0.1188118811881188,
+          "recall": 0.72,
+          "f1-score": 0.20396600566572237,
+          "support": 50.0
+        },
+        "relaxed": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 50.0
+        },
+        "sadness": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 50.0
+        },
+        "surprise": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 50.0
+        },
+        "micro avg": {
+          "precision": 0.14685314685314685,
+          "recall": 0.13548387096774195,
+          "f1-score": 0.14093959731543623,
+          "support": 465.0
+        },
+        "macro avg": {
+          "precision": 0.1498280018745126,
+          "recall": 0.154,
+          "f1-score": 0.11772284530661008,
+          "support": 465.0
+        },
+        "weighted avg": {
+          "precision": 0.09658924932743292,
+          "recall": 0.13548387096774195,
+          "f1-score": 0.08552798615569021,
+          "support": 465.0
+        }
+      },
+      "模型sha256": "54e389e328499654e570590092dbd6360e242987bc0f631362348a6a5bb7e6ef"
+    }
+  }
+}

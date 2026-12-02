@@ -1,4 +1,4 @@
-"""生成首批人工逐条编写的AI辅助合成增补，供审阅和训练；不创建测试集。"""
+"""生成首批逐条编写的AI辅助合成增补，供审阅和训练；不创建测试集。"""
 import argparse
 from collections import Counter
 import hashlib

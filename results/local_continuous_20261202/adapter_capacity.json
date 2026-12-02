@@ -1,0 +1,23 @@
+{
+  "deployed": {
+    "参数数": 29933568,
+    "r": 16,
+    "target_modules": [
+      "up_proj",
+      "q_proj",
+      "down_proj",
+      "k_proj",
+      "o_proj",
+      "gate_proj",
+      "v_proj"
+    ]
+  },
+  "new_native": {
+    "参数数": 1843200,
+    "r": 8,
+    "target_modules": [
+      "v_proj",
+      "q_proj"
+    ]
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "说明": "同ID配对诊断，开发集已参与多方案评价，不作为新盲测或因果归因。",
+  "样本数": 3712,
+  "指标": {
+    "reference": {
+      "accuracy": 0.6179956896551724,
+      "macro_f1": 0.5137820250621209,
+      "每类": {
+        "anger": {
+          "precision": 0.6102564102564103,
+          "recall": 0.6611111111111111,
+          "f1-score": 0.6346666666666667,
+          "support": 180.0
+        },
+        "anxiety": {
+          "precision": 0.7754901960784314,
+          "recall": 0.6343223736968725,
+          "f1-score": 0.6978385531539479,
+          "support": 1247.0
+        },
+        "care": {
+          "precision": 0.75,
+          "recall": 0.15,
+          "f1-score": 0.25,
+          "support": 20.0
+        },
+        "disgust": {
+          "precision": 0.5652173913043478,
+          "recall": 0.40625,
+          "f1-score": 0.4727272727272727,
+          "support": 32.0
+        },
+        "fear": {
+          "precision": 0.5418994413407822,
+          "recall": 0.6807017543859649,
+          "f1-score": 0.6034214618973561,
+          "support": 285.0
+        },
+        "gratitude": {
+          "precision": 0.4942528735632184,
+          "recall": 0.688,
+          "f1-score": 0.5752508361204013,
+          "support": 125.0
+        },
+        "helplessness": {
+          "precision": 0.68125,
+          "recall": 0.630057803468208,
+          "f1-score": 0.6546546546546547,
+          "support": 346.0
+        },
+        "joy": {
+          "precision": 0.46153846153846156,
+          "recall": 0.34285714285714286,
+          "f1-score": 0.39344262295081966,
+          "support": 35.0
+        },
+        "loneliness": {
+          "precision": 0.5412371134020618,
+          "recall": 0.695364238410596,
+          "f1-score": 0.6086956521739131,
+          "support": 151.0
+        },
+        "mixed": {
+          "precision": 0.3140096618357488,
+          "recall": 0.3217821782178218,
+          "f1-score": 0.31784841075794623,
+          "support": 202.0
+        },
+        "neutral": {
+          "precision": 0.37894736842105264,
+          "recall": 0.5669291338582677,
+          "f1-score": 0.45425867507886436,
+          "support": 127.0
+        },
+        "pride": {
+          "precision": 0.4090909090909091,
+          "recall": 0.45,
+          "f1-score": 0.42857142857142855,
+          "support": 40.0
+        },
+        "relaxed": {
+          "precision": 0.7463768115942029,
+          "recall": 0.7463768115942029,
+          "f1-score": 0.7463768115942029,
+          "support": 552.0
+        },
+        "sadness": {
+          "precision": 0.3870967741935484,
+          "recall": 0.42,
+          "f1-score": 0.4028776978417266,
+          "support": 200.0
+        },
+        "shame": {
+          "precision": 0.550561797752809,
+          "recall": 0.6125,
+          "f1-score": 0.5798816568047337,
+          "support": 160.0
+        },
+        "surprise": {
+          "precision": 0.4,
+          "recall": 0.4,
+          "f1-score": 0.4,
+          "support": 10.0
+        },
+        "accuracy": 0.6179956896551724,
+        "macro avg": {
+          "precision": 0.537951575648249,
+          "recall": 0.5253907842250117,
+          "f1-score": 0.5137820250621209,
+          "support": 3712.0
+        },
+        "weighted avg": {
+          "precision": 0.6382582520085857,
+          "recall": 0.6179956896551724,
+          "f1-score": 0.6220482645383011,
+          "support": 3712.0
+        }
+      }
+    },
+    "candidate": {
+      "accuracy": 0.6505926724137931,
+      "macro_f1": 0.551691365732349,
+      "每类": {
+        "anger": {
+          "precision": 0.6502463054187192,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.6892950391644909,
+          "support": 180.0
+        },
+        "anxiety": {
+          "precision": 0.734375,
+          "recall": 0.7914995990376904,
+          "f1-score": 0.7618680046314165,
+          "support": 1247.0
+        },
+        "care": {
+          "precision": 0.35714285714285715,
+          "recall": 0.25,
+          "f1-score": 0.29411764705882354,
+          "support": 20.0
+        },
+        "disgust": {
+          "precision": 0.6857142857142857,
+          "recall": 0.75,
+          "f1-score": 0.7164179104477612,
+          "support": 32.0
+        },
+        "fear": {
+          "precision": 0.6718146718146718,
+          "recall": 0.6105263157894737,
+          "f1-score": 0.6397058823529411,
+          "support": 285.0
+        },
+        "gratitude": {
+          "precision": 0.3942652329749104,
+          "recall": 0.88,
+          "f1-score": 0.5445544554455446,
+          "support": 125.0
+        },
+        "helplessness": {
+          "precision": 0.576017130620985,
+          "recall": 0.7774566473988439,
+          "f1-score": 0.6617466174661747,
+          "support": 346.0
+        },
+        "joy": {
+          "precision": 0.42,
+          "recall": 0.6,
+          "f1-score": 0.49411764705882355,
+          "support": 35.0
+        },
+        "loneliness": {
+          "precision": 0.845360824742268,
+          "recall": 0.543046357615894,
+          "f1-score": 0.6612903225806451,
+          "support": 151.0
+        },
+        "mixed": {
+          "precision": 0.5675675675675675,
+          "recall": 0.10396039603960396,
+          "f1-score": 0.17573221757322174,
+          "support": 202.0
+        },
+        "neutral": {
+          "precision": 0.42567567567567566,
+          "recall": 0.49606299212598426,
+          "f1-score": 0.4581818181818182,
+          "support": 127.0
+        },
+        "pride": {
+          "precision": 0.3611111111111111,
+          "recall": 0.65,
+          "f1-score": 0.4642857142857143,
+          "support": 40.0
+        },
+        "relaxed": {
+          "precision": 0.7936117936117936,
+          "recall": 0.5851449275362319,
+          "f1-score": 0.6736183524504692,
+          "support": 552.0
+        },
+        "sadness": {
+          "precision": 0.4790697674418605,
+          "recall": 0.515,
+          "f1-score": 0.4963855421686747,
+          "support": 200.0
+        },
+        "shame": {
+          "precision": 0.9333333333333333,
+          "recall": 0.4375,
+          "f1-score": 0.5957446808510638,
+          "support": 160.0
+        },
+        "surprise": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 10.0
+        },
+        "accuracy": 0.6505926724137931,
+        "macro avg": {
+          "precision": 0.5872065973231274,
+          "recall": 0.576470660554816,
+          "f1-score": 0.551691365732349,
+          "support": 3712.0
+        },
+        "weighted avg": {
+          "precision": 0.6777134489171315,
+          "recall": 0.6505926724137931,
+          "f1-score": 0.6420045850362818,
+          "support": 3712.0
+        }
+      }
+    }
+  },
+  "正确性转移": {
+    "正确到正确": 1872,
+    "错误到错误": 875,
+    "正确到错误": 422,
+    "错误到正确": 543
+  },
+  "各类F1差": {
+    "anger": 0.05462837249782415,
+    "anxiety": 0.06402945147746852,
+    "care": 0.04411764705882354,
+    "disgust": 0.24369063772048843,
+    "fear": 0.036284420455585,
+    "gratitude": -0.030696380674856694,
+    "helplessness": 0.007091962811520025,
+    "joy": 0.10067502410800389,
+    "loneliness": 0.05259467040673205,
+    "mixed": -0.1421161931847245,
+    "neutral": 0.00392314310295383,
+    "pride": 0.035714285714285754,
+    "relaxed": -0.07275845914373369,
+    "sadness": 0.09350784432694809,
+    "shame": 0.01586302404633011,
+    "surprise": 0.09999999999999998
+  },
+  "候选高频混淆": [
+    {
+      "truth": "relaxed",
+      "prediction": "gratitude",
+      "count": 124
+    },
+    {
+      "truth": "fear",
+      "prediction": "anxiety",
+      "count": 89
+    },
+    {
+      "truth": "mixed",
+      "prediction": "anxiety",
+      "count": 81
+    },
+    {
+      "truth": "anxiety",
+      "prediction": "helplessness",
+      "count": 80
+    },
+    {
+      "truth": "anxiety",
+      "prediction": "fear",
+      "count": 58
+    },
+    {
+      "truth": "relaxed",
+      "prediction": "neutral",
+      "count": 39
+    },
+    {
+      "truth": "shame",
+      "prediction": "anxiety",
+      "count": 39
+    },
+    {
+      "truth": "sadness",
+      "prediction": "helplessness",
+      "count": 36
+    },
+    {
+      "truth": "helplessness",
+      "prediction": "anxiety",
+      "count": 33
+    },
+    {
+      "truth": "mixed",
+      "prediction": "relaxed",
+      "count": 25
+    },
+    {
+      "truth": "neutral",
+      "prediction": "anxiety",
+      "count": 24
+    },
+    {
+      "truth": "anxiety",
+      "prediction": "relaxed",
+      "count": 24
+    },
+    {
+      "truth": "helplessness",
+      "prediction": "sadness",
+      "count": 23
+    },
+    {
+      "truth": "sadness",
+      "prediction": "anxiety",
+      "count": 23
+    },
+    {
+      "truth": "relaxed",
+      "prediction": "anxiety",
+      "count": 22
+    },
+    {
+      "truth": "anxiety",
+      "prediction": "anger",
+      "count": 21
+    },
+    {
+      "truth": "loneliness",
+      "prediction": "anxiety",
+      "count": 21
+    },
+    {
+      "truth": "mixed",
+      "prediction": "sadness",
+      "count": 19
+    },
+    {
+      "truth": "loneliness",
+      "prediction": "sadness",
+      "count": 19
+    },
+    {
+      "truth": "anxiety",
+      "prediction": "sadness",
+      "count": 19
+    }
+  ]
+}

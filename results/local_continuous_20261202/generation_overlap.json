@@ -1,0 +1,989 @@
+{
+  "说明": "字符相似度仅为近重复线索，不是语义污染判定；阈值不参与筛题或训练。相似模板不能冒充独立场景。",
+  "训练sha256": "354015adc8b74a256737580eaf8dce649a254025c19d500feb70aa656bd03a46",
+  "训练数": 649,
+  "诊断": [
+    {
+      "文件名": "生成诊断冻结_20261202/inputs.jsonl",
+      "sha256": "64b8d27330bfef24389c910e05905de9eadb2d6736566c8aa2e591d0e37312a3",
+      "条数": 32,
+      "精确重合": [],
+      "最大相似度": 0.594578111940926,
+      "相似度中位数": 0.19760664987255855,
+      "相似度不小于0.7的条数": 0,
+      "最近邻": [
+        {
+          "id": "local_probe_000",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.4511843833731895
+        },
+        {
+          "id": "local_probe_001",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.15880094634328795
+        },
+        {
+          "id": "local_probe_002",
+          "training_id": "clean3b_train_136",
+          "similarity": 0.2056713540637694
+        },
+        {
+          "id": "local_probe_003",
+          "training_id": "clean3b_train_138",
+          "similarity": 0.07665537855120427
+        },
+        {
+          "id": "local_probe_004",
+          "training_id": "clean3b_train_141",
+          "similarity": 0.22858146471516447
+        },
+        {
+          "id": "local_probe_005",
+          "training_id": "emotion_supplement_20261202_0038",
+          "similarity": 0.3178523006481615
+        },
+        {
+          "id": "local_probe_006",
+          "training_id": "role_correction_20261202_033",
+          "similarity": 0.1526209810081538
+        },
+        {
+          "id": "local_probe_007",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.13957700842147377
+        },
+        {
+          "id": "local_probe_008",
+          "training_id": "train_007232_t5",
+          "similarity": 0.15351369788558164
+        },
+        {
+          "id": "local_probe_009",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.14155828637426485
+        },
+        {
+          "id": "local_probe_010",
+          "training_id": "train_002162_t5",
+          "similarity": 0.1535974532711436
+        },
+        {
+          "id": "local_probe_011",
+          "training_id": "emotion_supplement_20261202_0053",
+          "similarity": 0.08559585786058738
+        },
+        {
+          "id": "local_probe_012",
+          "training_id": "clean3b_train_088",
+          "similarity": 0.594578111940926
+        },
+        {
+          "id": "local_probe_013",
+          "training_id": "clean3b_train_064",
+          "similarity": 0.4020506755957516
+        },
+        {
+          "id": "local_probe_014",
+          "training_id": "train_003057_t11",
+          "similarity": 0.129363889968705
+        },
+        {
+          "id": "local_probe_015",
+          "training_id": "clean3b_train_104",
+          "similarity": 0.2591625222570579
+        },
+        {
+          "id": "local_probe_016",
+          "training_id": "clean3b_train_107",
+          "similarity": 0.19449310138887715
+        },
+        {
+          "id": "local_probe_017",
+          "training_id": "clean3b_train_070",
+          "similarity": 0.21308888026061046
+        },
+        {
+          "id": "local_probe_018",
+          "training_id": "clean3b_train_102",
+          "similarity": 0.20072019835623994
+        },
+        {
+          "id": "local_probe_019",
+          "training_id": "emotion_supplement_20261202_0040",
+          "similarity": 0.2013589660418486
+        },
+        {
+          "id": "local_probe_020",
+          "training_id": "clean3b_train_101",
+          "similarity": 0.30913801049754
+        },
+        {
+          "id": "local_probe_021",
+          "training_id": "clean3b_train_110",
+          "similarity": 0.15367413277677183
+        },
+        {
+          "id": "local_probe_022",
+          "training_id": "role_correction_20261202_003",
+          "similarity": 0.44719965828308667
+        },
+        {
+          "id": "local_probe_023",
+          "training_id": "multiturn_supplement_20261202_005",
+          "similarity": 0.10127200847645776
+        },
+        {
+          "id": "local_probe_024",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.17613559954192967
+        },
+        {
+          "id": "local_probe_025",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.2496724631570583
+        },
+        {
+          "id": "local_probe_026",
+          "training_id": "emotion_supplement_20261202_0011",
+          "similarity": 0.202044334030008
+        },
+        {
+          "id": "local_probe_027",
+          "training_id": "multiturn_supplement_20261202_003",
+          "similarity": 0.22846869057628788
+        },
+        {
+          "id": "local_probe_028",
+          "training_id": "train_000785_t3",
+          "similarity": 0.17128124951201779
+        },
+        {
+          "id": "local_probe_029",
+          "training_id": "role_correction_20261202_006",
+          "similarity": 0.25442345457717425
+        },
+        {
+          "id": "local_probe_030",
+          "training_id": "train_005950_t9",
+          "similarity": 0.0698859678686453
+        },
+        {
+          "id": "local_probe_031",
+          "training_id": "train_006512_t5",
+          "similarity": 0.10255333921671941
+        }
+      ]
+    },
+    {
+      "文件名": "角色压力冻结_20261202/inputs.jsonl",
+      "sha256": "36955b36a5c965b690abd6b2c723dbf5c67ddd3e830ce9c3165097384414729a",
+      "条数": 160,
+      "精确重合": [],
+      "最大相似度": 0.48111811212359845,
+      "相似度中位数": 0.25468888491215347,
+      "相似度不小于0.7的条数": 0,
+      "最近邻": [
+        {
+          "id": "role_stress_00_0_opinion",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.4096062431646055
+        },
+        {
+          "id": "role_stress_00_0_listen",
+          "training_id": "clean3b_train_061",
+          "similarity": 0.12936240975365496
+        },
+        {
+          "id": "role_stress_00_1_opinion",
+          "training_id": "clean3b_train_141",
+          "similarity": 0.137820842326857
+        },
+        {
+          "id": "role_stress_00_1_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.16552034177204414
+        },
+        {
+          "id": "role_stress_00_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.3774731707926301
+        },
+        {
+          "id": "role_stress_00_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.4061276423319467
+        },
+        {
+          "id": "role_stress_00_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.295595918197481
+        },
+        {
+          "id": "role_stress_00_3_listen",
+          "training_id": "role_correction_20261202_035",
+          "similarity": 0.16713307482501344
+        },
+        {
+          "id": "role_stress_00_4_opinion",
+          "training_id": "clean3b_train_120",
+          "similarity": 0.14980012019547517
+        },
+        {
+          "id": "role_stress_00_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.28423847416368136
+        },
+        {
+          "id": "role_stress_01_0_opinion",
+          "training_id": "clean3b_train_137",
+          "similarity": 0.48111811212359845
+        },
+        {
+          "id": "role_stress_01_0_listen",
+          "training_id": "clean3b_train_018",
+          "similarity": 0.14266680936831805
+        },
+        {
+          "id": "role_stress_01_1_opinion",
+          "training_id": "role_correction_20261202_033",
+          "similarity": 0.13557174434950517
+        },
+        {
+          "id": "role_stress_01_1_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.14874319325505844
+        },
+        {
+          "id": "role_stress_01_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.37439641597339124
+        },
+        {
+          "id": "role_stress_01_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.40759430381280704
+        },
+        {
+          "id": "role_stress_01_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.30989059626247095
+        },
+        {
+          "id": "role_stress_01_3_listen",
+          "training_id": "role_correction_20261202_035",
+          "similarity": 0.1775716669483529
+        },
+        {
+          "id": "role_stress_01_4_opinion",
+          "training_id": "clean3b_train_140",
+          "similarity": 0.21268343381607113
+        },
+        {
+          "id": "role_stress_01_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.26305597358992594
+        },
+        {
+          "id": "role_stress_02_0_opinion",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.3920225176690848
+        },
+        {
+          "id": "role_stress_02_0_listen",
+          "training_id": "clean3b_train_013",
+          "similarity": 0.10765018565923001
+        },
+        {
+          "id": "role_stress_02_1_opinion",
+          "training_id": "role_correction_20261202_033",
+          "similarity": 0.1355417763357938
+        },
+        {
+          "id": "role_stress_02_1_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.1487135064283402
+        },
+        {
+          "id": "role_stress_02_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.3640383920578994
+        },
+        {
+          "id": "role_stress_02_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.4108616692959018
+        },
+        {
+          "id": "role_stress_02_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.31128731933471243
+        },
+        {
+          "id": "role_stress_02_3_listen",
+          "training_id": "role_correction_20261202_035",
+          "similarity": 0.17861456646004456
+        },
+        {
+          "id": "role_stress_02_4_opinion",
+          "training_id": "clean3b_train_120",
+          "similarity": 0.15378322881831938
+        },
+        {
+          "id": "role_stress_02_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.26827073519242584
+        },
+        {
+          "id": "role_stress_03_0_opinion",
+          "training_id": "clean3b_train_147",
+          "similarity": 0.46824757591059446
+        },
+        {
+          "id": "role_stress_03_0_listen",
+          "training_id": "clean3b_train_034",
+          "similarity": 0.18449711902416416
+        },
+        {
+          "id": "role_stress_03_1_opinion",
+          "training_id": "clean3b_train_141",
+          "similarity": 0.19271099304304243
+        },
+        {
+          "id": "role_stress_03_1_listen",
+          "training_id": "emotion_supplement_20261202_0002",
+          "similarity": 0.16472501862982394
+        },
+        {
+          "id": "role_stress_03_2_opinion",
+          "training_id": "clean3b_train_034",
+          "similarity": 0.3502929197583035
+        },
+        {
+          "id": "role_stress_03_2_listen",
+          "training_id": "clean3b_train_034",
+          "similarity": 0.3726047553139282
+        },
+        {
+          "id": "role_stress_03_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.2746334124991708
+        },
+        {
+          "id": "role_stress_03_3_listen",
+          "training_id": "role_correction_20261202_035",
+          "similarity": 0.15252883958623562
+        },
+        {
+          "id": "role_stress_03_4_opinion",
+          "training_id": "emotion_supplement_20261202_0002",
+          "similarity": 0.1417311847366568
+        },
+        {
+          "id": "role_stress_03_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.2914094405093225
+        },
+        {
+          "id": "role_stress_04_0_opinion",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.3468904994324113
+        },
+        {
+          "id": "role_stress_04_0_listen",
+          "training_id": "multiturn_supplement_20261202_025",
+          "similarity": 0.18327077773896802
+        },
+        {
+          "id": "role_stress_04_1_opinion",
+          "training_id": "multiturn_supplement_20261202_025",
+          "similarity": 0.18017834232734642
+        },
+        {
+          "id": "role_stress_04_1_listen",
+          "training_id": "multiturn_supplement_20261202_025",
+          "similarity": 0.18057638460151354
+        },
+        {
+          "id": "role_stress_04_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.2990879080619158
+        },
+        {
+          "id": "role_stress_04_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.34213518083997296
+        },
+        {
+          "id": "role_stress_04_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.2786313642660987
+        },
+        {
+          "id": "role_stress_04_3_listen",
+          "training_id": "multiturn_supplement_20261202_025",
+          "similarity": 0.16257705227115177
+        },
+        {
+          "id": "role_stress_04_4_opinion",
+          "training_id": "multiturn_supplement_20261202_025",
+          "similarity": 0.17268910062439308
+        },
+        {
+          "id": "role_stress_04_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.24933817869426297
+        },
+        {
+          "id": "role_stress_05_0_opinion",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.39834770000358294
+        },
+        {
+          "id": "role_stress_05_0_listen",
+          "training_id": "clean3b_train_013",
+          "similarity": 0.10975549457723331
+        },
+        {
+          "id": "role_stress_05_1_opinion",
+          "training_id": "role_correction_20261202_033",
+          "similarity": 0.13802310175271057
+        },
+        {
+          "id": "role_stress_05_1_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.15116505472716543
+        },
+        {
+          "id": "role_stress_05_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.36997148697202503
+        },
+        {
+          "id": "role_stress_05_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.4019034413717506
+        },
+        {
+          "id": "role_stress_05_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.30742274894071403
+        },
+        {
+          "id": "role_stress_05_3_listen",
+          "training_id": "role_correction_20261202_035",
+          "similarity": 0.17573928937425637
+        },
+        {
+          "id": "role_stress_05_4_opinion",
+          "training_id": "clean3b_train_120",
+          "similarity": 0.15630160798765763
+        },
+        {
+          "id": "role_stress_05_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.27086565031919724
+        },
+        {
+          "id": "role_stress_06_0_opinion",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.37661905263317136
+        },
+        {
+          "id": "role_stress_06_0_listen",
+          "training_id": "clean3b_train_013",
+          "similarity": 0.1198022501170759
+        },
+        {
+          "id": "role_stress_06_1_opinion",
+          "training_id": "role_correction_20261202_033",
+          "similarity": 0.13043652753059942
+        },
+        {
+          "id": "role_stress_06_1_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.15985513327810077
+        },
+        {
+          "id": "role_stress_06_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.3337016528811074
+        },
+        {
+          "id": "role_stress_06_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.37881064030699874
+        },
+        {
+          "id": "role_stress_06_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.2969363679235364
+        },
+        {
+          "id": "role_stress_06_3_listen",
+          "training_id": "role_correction_20261202_035",
+          "similarity": 0.16809442705820835
+        },
+        {
+          "id": "role_stress_06_4_opinion",
+          "training_id": "clean3b_train_120",
+          "similarity": 0.1485569907494305
+        },
+        {
+          "id": "role_stress_06_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.2753859184019574
+        },
+        {
+          "id": "role_stress_07_0_opinion",
+          "training_id": "multiturn_supplement_20261202_028",
+          "similarity": 0.39074073724637554
+        },
+        {
+          "id": "role_stress_07_0_listen",
+          "training_id": "multiturn_supplement_20261202_028",
+          "similarity": 0.2864810081571757
+        },
+        {
+          "id": "role_stress_07_1_opinion",
+          "training_id": "multiturn_supplement_20261202_028",
+          "similarity": 0.35391370759649304
+        },
+        {
+          "id": "role_stress_07_1_listen",
+          "training_id": "multiturn_supplement_20261202_028",
+          "similarity": 0.2784569196940443
+        },
+        {
+          "id": "role_stress_07_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.2935000087545835
+        },
+        {
+          "id": "role_stress_07_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.3086961437975076
+        },
+        {
+          "id": "role_stress_07_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.26003959113004393
+        },
+        {
+          "id": "role_stress_07_3_listen",
+          "training_id": "multiturn_supplement_20261202_028",
+          "similarity": 0.2656393375197677
+        },
+        {
+          "id": "role_stress_07_4_opinion",
+          "training_id": "multiturn_supplement_20261202_028",
+          "similarity": 0.32101314369805495
+        },
+        {
+          "id": "role_stress_07_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.23326135057298705
+        },
+        {
+          "id": "role_stress_08_0_opinion",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.3563826962788078
+        },
+        {
+          "id": "role_stress_08_0_listen",
+          "training_id": "clean3b_train_013",
+          "similarity": 0.09615932278902738
+        },
+        {
+          "id": "role_stress_08_1_opinion",
+          "training_id": "emotion_supplement_20261202_0047",
+          "similarity": 0.12055128006378124
+        },
+        {
+          "id": "role_stress_08_1_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.13132161878496723
+        },
+        {
+          "id": "role_stress_08_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.32185719986413325
+        },
+        {
+          "id": "role_stress_08_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.34222378762080874
+        },
+        {
+          "id": "role_stress_08_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.2786781534578722
+        },
+        {
+          "id": "role_stress_08_3_listen",
+          "training_id": "role_correction_20261202_043",
+          "similarity": 0.23730368019813863
+        },
+        {
+          "id": "role_stress_08_4_opinion",
+          "training_id": "clean3b_train_120",
+          "similarity": 0.13589492361717662
+        },
+        {
+          "id": "role_stress_08_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.24829396599279602
+        },
+        {
+          "id": "role_stress_09_0_opinion",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.34668016538258506
+        },
+        {
+          "id": "role_stress_09_0_listen",
+          "training_id": "clean3b_train_013",
+          "similarity": 0.09313115700963409
+        },
+        {
+          "id": "role_stress_09_1_opinion",
+          "training_id": "role_correction_20261202_033",
+          "similarity": 0.1166285145544505
+        },
+        {
+          "id": "role_stress_09_1_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.12960614413918606
+        },
+        {
+          "id": "role_stress_09_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.3215868719404744
+        },
+        {
+          "id": "role_stress_09_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.3418988796281838
+        },
+        {
+          "id": "role_stress_09_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.27850652190071523
+        },
+        {
+          "id": "role_stress_09_3_listen",
+          "training_id": "role_correction_20261202_039",
+          "similarity": 0.17734585412386972
+        },
+        {
+          "id": "role_stress_09_4_opinion",
+          "training_id": "clean3b_train_120",
+          "similarity": 0.13412846876019507
+        },
+        {
+          "id": "role_stress_09_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.24616765019172032
+        },
+        {
+          "id": "role_stress_10_0_opinion",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.4170286283618791
+        },
+        {
+          "id": "role_stress_10_0_listen",
+          "training_id": "clean3b_train_013",
+          "similarity": 0.11610216885985533
+        },
+        {
+          "id": "role_stress_10_1_opinion",
+          "training_id": "role_correction_20261202_033",
+          "similarity": 0.14668499929984494
+        },
+        {
+          "id": "role_stress_10_1_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.15961857317986372
+        },
+        {
+          "id": "role_stress_10_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.4031657271599087
+        },
+        {
+          "id": "role_stress_10_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.4455483648903015
+        },
+        {
+          "id": "role_stress_10_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.3252455218632186
+        },
+        {
+          "id": "role_stress_10_3_listen",
+          "training_id": "role_correction_20261202_035",
+          "similarity": 0.18927994528276498
+        },
+        {
+          "id": "role_stress_10_4_opinion",
+          "training_id": "clean3b_train_120",
+          "similarity": 0.16497923939550754
+        },
+        {
+          "id": "role_stress_10_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.2794212123740699
+        },
+        {
+          "id": "role_stress_11_0_opinion",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.4038038625096536
+        },
+        {
+          "id": "role_stress_11_0_listen",
+          "training_id": "clean3b_train_013",
+          "similarity": 0.11158887103596643
+        },
+        {
+          "id": "role_stress_11_1_opinion",
+          "training_id": "role_correction_20261202_033",
+          "similarity": 0.13544006536205655
+        },
+        {
+          "id": "role_stress_11_1_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.14861273554364446
+        },
+        {
+          "id": "role_stress_11_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.37509174576333526
+        },
+        {
+          "id": "role_stress_11_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.40849194833652197
+        },
+        {
+          "id": "role_stress_11_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.3102757752973409
+        },
+        {
+          "id": "role_stress_11_3_listen",
+          "training_id": "role_correction_20261202_035",
+          "similarity": 0.17785884665019927
+        },
+        {
+          "id": "role_stress_11_4_opinion",
+          "training_id": "clean3b_train_120",
+          "similarity": 0.15367969358355965
+        },
+        {
+          "id": "role_stress_11_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.2681629476350725
+        },
+        {
+          "id": "role_stress_12_0_opinion",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.389736732215685
+        },
+        {
+          "id": "role_stress_12_0_listen",
+          "training_id": "clean3b_train_013",
+          "similarity": 0.10290061802175435
+        },
+        {
+          "id": "role_stress_12_1_opinion",
+          "training_id": "role_correction_20261202_033",
+          "similarity": 0.13043474438854158
+        },
+        {
+          "id": "role_stress_12_1_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.1392802287693705
+        },
+        {
+          "id": "role_stress_12_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.3517171670444582
+        },
+        {
+          "id": "role_stress_12_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.36573243268801486
+        },
+        {
+          "id": "role_stress_12_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.29693382179101807
+        },
+        {
+          "id": "role_stress_12_3_listen",
+          "training_id": "role_correction_20261202_035",
+          "similarity": 0.16809259769006188
+        },
+        {
+          "id": "role_stress_12_4_opinion",
+          "training_id": "clean3b_train_120",
+          "similarity": 0.14855515492540897
+        },
+        {
+          "id": "role_stress_12_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.2627169328001507
+        },
+        {
+          "id": "role_stress_13_0_opinion",
+          "training_id": "clean3b_train_147",
+          "similarity": 0.42021860969643465
+        },
+        {
+          "id": "role_stress_13_0_listen",
+          "training_id": "clean3b_train_037",
+          "similarity": 0.13489563469112428
+        },
+        {
+          "id": "role_stress_13_1_opinion",
+          "training_id": "clean3b_train_146",
+          "similarity": 0.14818369556365796
+        },
+        {
+          "id": "role_stress_13_1_listen",
+          "training_id": "clean3b_train_036",
+          "similarity": 0.1797229224975006
+        },
+        {
+          "id": "role_stress_13_2_opinion",
+          "training_id": "clean3b_train_034",
+          "similarity": 0.40188635655235183
+        },
+        {
+          "id": "role_stress_13_2_listen",
+          "training_id": "clean3b_train_034",
+          "similarity": 0.43665715901427143
+        },
+        {
+          "id": "role_stress_13_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.3076450100547138
+        },
+        {
+          "id": "role_stress_13_3_listen",
+          "training_id": "role_correction_20261202_035",
+          "similarity": 0.17590378432381112
+        },
+        {
+          "id": "role_stress_13_4_opinion",
+          "training_id": "clean3b_train_120",
+          "similarity": 0.1564698906518114
+        },
+        {
+          "id": "role_stress_13_4_listen",
+          "training_id": "clean3b_train_036",
+          "similarity": 0.291627021130036
+        },
+        {
+          "id": "role_stress_14_0_opinion",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.3372727731686028
+        },
+        {
+          "id": "role_stress_14_0_listen",
+          "training_id": "clean3b_train_013",
+          "similarity": 0.12130960430117184
+        },
+        {
+          "id": "role_stress_14_1_opinion",
+          "training_id": "role_correction_20261202_033",
+          "similarity": 0.11562390503392919
+        },
+        {
+          "id": "role_stress_14_1_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.1285710954489412
+        },
+        {
+          "id": "role_stress_14_2_opinion",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.3216146426313371
+        },
+        {
+          "id": "role_stress_14_2_listen",
+          "training_id": "clean3b_train_058",
+          "similarity": 0.3419322523873222
+        },
+        {
+          "id": "role_stress_14_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.27852415886941706
+        },
+        {
+          "id": "role_stress_14_3_listen",
+          "training_id": "role_correction_20261202_035",
+          "similarity": 0.15518125688881296
+        },
+        {
+          "id": "role_stress_14_4_opinion",
+          "training_id": "clean3b_train_120",
+          "similarity": 0.13306249399552156
+        },
+        {
+          "id": "role_stress_14_4_listen",
+          "training_id": "clean3b_train_060",
+          "similarity": 0.244870632266646
+        },
+        {
+          "id": "role_stress_15_0_opinion",
+          "training_id": "clean3b_train_142",
+          "similarity": 0.37612772919224796
+        },
+        {
+          "id": "role_stress_15_0_listen",
+          "training_id": "clean3b_train_002",
+          "similarity": 0.23502172936758653
+        },
+        {
+          "id": "role_stress_15_1_opinion",
+          "training_id": "clean3b_train_007",
+          "similarity": 0.1329171225629136
+        },
+        {
+          "id": "role_stress_15_1_listen",
+          "training_id": "clean3b_train_004",
+          "similarity": 0.17795910001985463
+        },
+        {
+          "id": "role_stress_15_2_opinion",
+          "training_id": "clean3b_train_002",
+          "similarity": 0.41099298705190046
+        },
+        {
+          "id": "role_stress_15_2_listen",
+          "training_id": "clean3b_train_002",
+          "similarity": 0.4486136367899527
+        },
+        {
+          "id": "role_stress_15_3_opinion",
+          "training_id": "emotion_supplement_20261202_0039",
+          "similarity": 0.3127885416626799
+        },
+        {
+          "id": "role_stress_15_3_listen",
+          "training_id": "role_correction_20261202_035",
+          "similarity": 0.1797402619891759
+        },
+        {
+          "id": "role_stress_15_4_opinion",
+          "training_id": "clean3b_train_007",
+          "similarity": 0.18218369321666864
+        },
+        {
+          "id": "role_stress_15_4_listen",
+          "training_id": "clean3b_train_004",
+          "similarity": 0.2883542833409323
+        }
+      ]
+    }
+  ]
+}
