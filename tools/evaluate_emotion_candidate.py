@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 import joblib
+from scipy.sparse import hstack
 from sklearn.metrics import accuracy_score, classification_report, f1_score
 from threadpoolctl import threadpool_limits
 
@@ -28,7 +29,16 @@ def main():
     with threadpool_limits(limits=1):
         for name, path in [('baseline', args.baseline), (selected, args.candidates / f'{selected}.joblib')]:
             model = joblib.load(path)
-            predictions = model['emotion'].predict(model['vectorizer'].transform(texts))
+            turns = model.get('context_turns', 1)
+            context_vectorizer = model.get('context_vectorizer')
+            feature_texts = texts
+            if turns > 1 and context_vectorizer is None:
+                feature_texts = ['\n'.join([t['content'].strip() for t in r['input']['history'] if t['role'] == 'user'][-turns:]) for r in rows]
+            features = model['vectorizer'].transform(feature_texts)
+            if context_vectorizer is not None:
+                previous = ['\n'.join([t['content'].strip() for t in r['input']['history'] if t['role'] == 'user'][-3:-1]) for r in rows]
+                features = hstack([features, context_vectorizer.transform(previous) * model['context_weight']]).tocsr()
+            predictions = model['emotion'].predict(features)
             report['runs'][name] = {'样本数': len(rows), 'accuracy': accuracy_score(labels, predictions),
                 'macro_f1': f1_score(labels, predictions, labels=order, average='macro', zero_division=0),
                 '每类': classification_report(labels, predictions, labels=order, output_dict=True, zero_division=0)}
