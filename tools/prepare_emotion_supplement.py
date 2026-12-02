@@ -122,7 +122,7 @@ def main():
     content = ''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in rows)
     (args.output / 'train.jsonl').write_text(content, encoding='utf-8')
     audit = {'新增条数': len(rows), '情感分布': dict(Counter(r['emotion_label'] for r in rows)),
-        'sha256': hashlib.sha256(content.encode()).hexdigest(), '原有数据未修改': True,
+        'sha256': hashlib.sha256((args.output / 'train.jsonl').read_bytes()).hexdigest(), '原有数据未修改': True,
         '精确去重': '与本机数据目录JSONL的用户历史文本及本批文本比对，空白归一化',
         '局限': '未做语义近重复穷尽审查，均为单轮合成样本，不能替代真实多轮数据及独立标注',
         '使用限制': '未训练，未混入旧数据；不提供虚构画像或记忆标签，不得用旧脚本自动填空画像训练；不作测试集。'}
