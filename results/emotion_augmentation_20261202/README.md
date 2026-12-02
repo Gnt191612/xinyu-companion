@@ -17,4 +17,4 @@ CPU单线程，固定14758条原训练样本、3712条开发样本。词表只�
 
 本轮没有读取官方验证集、没有替换部署或生成模型，未分配训练显存，没有结束其他应用。下一步应优先独立审查关怀混淆样本及补多轮边界场景，不能把这80条重复上采样后称为新增覆盖。
 
-脚本tools/train_emotion_augmentation.py要求--data原train_sft.jsonl、--split既有划分.json、--supplement新增train.jsonl、--output新输出目录。候选仅含情感分类器，不兼容直接覆盖带画像字段的旧部署包。
+脚本tools/train_emotion_augmentation.py要求--data原train_sft.jsonl、--split既有划分.json、--supplement新增train.jsonl、--output新输出目录。接口复查更正：当前latest的必要字段是vectorizer、emotion和predict_proba，画像来自history；此类逻辑回归候选可满足结构要求，部署效果仍待验收。

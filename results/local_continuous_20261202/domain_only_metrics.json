@@ -1,0 +1,242 @@
+{
+  "说明": "端到端数据增补对照：每方案在各自训练文本拟合词表、按各自训练标签算balanced权重；这两项随增补一起变化，不宣称单一因素因果。只训练两次，不按外部结果改参数。",
+  "原训练数": 14758,
+  "增补数": 4609,
+  "原开发数": 3712,
+  "CPED验证数": 7197,
+  "增补分布": {
+    "gratitude": 109,
+    "disgust": 500,
+    "fear": 500,
+    "surprise": 500,
+    "sadness": 500,
+    "joy": 500,
+    "anxiety": 500,
+    "relaxed": 500,
+    "anger": 500,
+    "neutral": 500
+  },
+  "增补sha256": "ef09b02742fb6bc54ed7ff884048803c82e196ebfdef07312204843ad36fdc5a",
+  "runs": {
+    "cped_only": {
+      "scores": {
+        "project_dev": {
+          "samples": 3712,
+          "accuracy": 0.12338362068965517,
+          "macro_f1": 0.07034967499459632,
+          "每类": {
+            "anger": {
+              "precision": 0.14942528735632185,
+              "recall": 0.07222222222222222,
+              "f1-score": 0.09737827715355805,
+              "support": 180.0
+            },
+            "anxiety": {
+              "precision": 0.398972602739726,
+              "recall": 0.1868484362469928,
+              "f1-score": 0.2545057345712725,
+              "support": 1247.0
+            },
+            "care": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 20.0
+            },
+            "disgust": {
+              "precision": 0.018292682926829267,
+              "recall": 0.1875,
+              "f1-score": 0.03333333333333333,
+              "support": 32.0
+            },
+            "fear": {
+              "precision": 0.07170923379174853,
+              "recall": 0.256140350877193,
+              "f1-score": 0.11204911742133537,
+              "support": 285.0
+            },
+            "gratitude": {
+              "precision": 0.5087719298245614,
+              "recall": 0.232,
+              "f1-score": 0.31868131868131866,
+              "support": 125.0
+            },
+            "helplessness": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 346.0
+            },
+            "joy": {
+              "precision": 0.058823529411764705,
+              "recall": 0.08571428571428572,
+              "f1-score": 0.06976744186046512,
+              "support": 35.0
+            },
+            "loneliness": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 151.0
+            },
+            "mixed": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 202.0
+            },
+            "neutral": {
+              "precision": 0.03751803751803752,
+              "recall": 0.2047244094488189,
+              "f1-score": 0.06341463414634146,
+              "support": 127.0
+            },
+            "pride": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 40.0
+            },
+            "relaxed": {
+              "precision": 0.12222222222222222,
+              "recall": 0.03985507246376811,
+              "f1-score": 0.060109289617486336,
+              "support": 552.0
+            },
+            "sadness": {
+              "precision": 0.07454289732770746,
+              "recall": 0.265,
+              "f1-score": 0.1163556531284303,
+              "support": 200.0
+            },
+            "shame": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 160.0
+            },
+            "surprise": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 10.0
+            },
+            "accuracy": 0.12338362068965517,
+            "macro avg": {
+              "precision": 0.09001740144493245,
+              "recall": 0.09562529856083005,
+              "f1-score": 0.07034967499459632,
+              "support": 3712.0
+            },
+            "weighted avg": {
+              "precision": 0.18810162620672521,
+              "recall": 0.12338362068965517,
+              "f1-score": 0.12787703350247026,
+              "support": 3712.0
+            }
+          },
+          "未覆盖类别预测数": 0
+        },
+        "cped_validation": {
+          "samples": 7197,
+          "accuracy": 0.17298874531054606,
+          "macro_f1": 0.15275556010821106,
+          "每类": {
+            "anger": {
+              "precision": 0.33118556701030927,
+              "recall": 0.15982587064676618,
+              "f1-score": 0.2156040268456376,
+              "support": 1608.0
+            },
+            "anxiety": {
+              "precision": 0.1565217391304348,
+              "recall": 0.19062027231467474,
+              "f1-score": 0.17189631650750342,
+              "support": 661.0
+            },
+            "disgust": {
+              "precision": 0.0580964153275649,
+              "recall": 0.23737373737373738,
+              "f1-score": 0.09334657398212512,
+              "support": 198.0
+            },
+            "fear": {
+              "precision": 0.030666666666666665,
+              "recall": 0.19658119658119658,
+              "f1-score": 0.0530565167243368,
+              "support": 117.0
+            },
+            "gratitude": {
+              "precision": 0.1,
+              "recall": 0.8461538461538461,
+              "f1-score": 0.17886178861788618,
+              "support": 13.0
+            },
+            "joy": {
+              "precision": 0.09186046511627907,
+              "recall": 0.21351351351351353,
+              "f1-score": 0.12845528455284552,
+              "support": 370.0
+            },
+            "neutral": {
+              "precision": 0.5555555555555556,
+              "recall": 0.14235444657709534,
+              "f1-score": 0.22663610898905018,
+              "support": 3126.0
+            },
+            "relaxed": {
+              "precision": 0.09726027397260274,
+              "recall": 0.13733075435203096,
+              "f1-score": 0.11387329591018444,
+              "support": 517.0
+            },
+            "sadness": {
+              "precision": 0.08301404853128991,
+              "recall": 0.23722627737226276,
+              "f1-score": 0.12298959318826869,
+              "support": 274.0
+            },
+            "surprise": {
+              "precision": 0.15653298835705046,
+              "recall": 0.3865814696485623,
+              "f1-score": 0.22283609576427257,
+              "support": 313.0
+            },
+            "accuracy": 0.17298874531054606,
+            "macro avg": {
+              "precision": 0.16606937196677535,
+              "recall": 0.2747561384533686,
+              "f1-score": 0.15275556010821106,
+              "support": 7197.0
+            },
+            "weighted avg": {
+              "precision": 0.35363034967479623,
+              "recall": 0.17298874531054606,
+              "f1-score": 0.1953094970424035,
+              "support": 7197.0
+            }
+          },
+          "未覆盖类别预测数": 0
+        }
+      },
+      "seconds": 1.1410000000032596,
+      "iterations": [
+        101
+      ],
+      "trained_classes": [
+        "anger",
+        "anxiety",
+        "disgust",
+        "fear",
+        "gratitude",
+        "joy",
+        "neutral",
+        "relaxed",
+        "sadness",
+        "surprise"
+      ],
+      "training_samples": 4609
+    }
+  },
+  "domain_only": true
+}
