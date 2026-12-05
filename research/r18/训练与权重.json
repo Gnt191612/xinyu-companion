@@ -1,0 +1,65 @@
+{
+  "基座": "unsloth/Qwen3-4B-Instruct-2507-bnb-4bit",
+  "基座修订": "f12db89cd5156e090618dded9b4367f23f8f3b33",
+  "权重指纹": {
+    "R4": "11aacd44aee54053c528ad8353bf5002dfd6d227c227603ba7609934597ce2bf",
+    "R4.1": "0aff4b4bb26c6931cd2a549e4dfd580ca8a9df67f1282cb3c7b9634c0f263f67",
+    "R4.2": "0b158ead610f94c2b9a73cc73b8597f87815091c6c720de4cd571f312e3070b1",
+    "R4.3": "03b34fdcef0d4eb8ca668b7c92436db8eda13de38642276171070244a6b1f0fb"
+  },
+  "共用权重": {
+    "V4": "R4",
+    "V4.1": "R4.3",
+    "R4.4": "R4.3"
+  },
+  "续训": {
+    "R4.2": {
+      "seed": 20261202,
+      "rank": 8,
+      "alpha": 16,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "learning_rate": 1.2e-05,
+      "micro_batch": 1,
+      "accumulation": 2,
+      "epochs": 1,
+      "samples": 216,
+      "steps": 108,
+      "max_length": 768,
+      "data_sha256": "02c35e136a1b1ba78fd991f2bd2d116d5d2a153ffd324426520dfa4231ae9d15",
+      "parent_sha256": "0aff4b4bb26c6931cd2a549e4dfd580ca8a9df67f1282cb3c7b9634c0f263f67",
+      "起点": "0aff4b4bb26c6931cd2a549e4dfd580ca8a9df67f1282cb3c7b9634c0f263f67",
+      "权重": "0b158ead610f94c2b9a73cc73b8597f87815091c6c720de4cd571f312e3070b1",
+      "训练数据": "02c35e136a1b1ba78fd991f2bd2d116d5d2a153ffd324426520dfa4231ae9d15",
+      "步数": 108,
+      "最低空闲MiB": 2448.0,
+      "秒": 140.60999999998603
+    },
+    "R4.3": {
+      "seed": 20261202,
+      "rank": 8,
+      "alpha": 16,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "learning_rate": 1.2e-05,
+      "micro_batch": 1,
+      "accumulation": 2,
+      "epochs": 1,
+      "samples": 216,
+      "steps": 108,
+      "max_length": 768,
+      "data_sha256": "02c35e136a1b1ba78fd991f2bd2d116d5d2a153ffd324426520dfa4231ae9d15",
+      "parent_sha256": "0aff4b4bb26c6931cd2a549e4dfd580ca8a9df67f1282cb3c7b9634c0f263f67",
+      "起点": "0aff4b4bb26c6931cd2a549e4dfd580ca8a9df67f1282cb3c7b9634c0f263f67",
+      "权重": "03b34fdcef0d4eb8ca668b7c92436db8eda13de38642276171070244a6b1f0fb",
+      "训练数据": "02c35e136a1b1ba78fd991f2bd2d116d5d2a153ffd324426520dfa4231ae9d15",
+      "步数": 108,
+      "最低空闲MiB": 2551.0,
+      "秒": 287.7970000000205
+    }
+  }
+}
