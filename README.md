@@ -2,6 +2,8 @@
 
 Built with Qwen. 基于 Qwen2.5-3B-Instruct 与 LoRA 的离线中文情感陪伴项目，提供 Windows 桌面与本机网页入口。
 
+当前正式模型为 **心语 B3**。4B 研究版由 **R4** 负责首答和日常陪伴，**R4.1** 负责角色复查；**V4.1** 会根据草稿补答遗漏的角色。模型命名、实验旧名和对应下载入口见[模型版本索引](docs/模型版本.md)。
+
 **初赛作品已提交并通过平台自动化测评；初赛提交截止后，本仓库源代码以 [MIT 许可](LICENSE) 开源。**
 
 ## 项目亮点
@@ -20,7 +22,7 @@ Built with Qwen. 基于 Qwen2.5-3B-Instruct 与 LoRA 的离线中文情感陪伴
 
 完整安装包 v2.0.2 已构建，内置模型、Python、CUDA 版 PyTorch、推理依赖及最新桌面入口，无需手动安装 Python、pip 包或 CUDA Toolkit，也无需另打补丁。当前保留为候选发行：包内独立环境和真实聊天已通过，安装器在自动化环境写入快捷方式及卸载注册表时被拒绝访问，完整安装验收尚未通过，暂不替换正式下载。详见 [完整安装验收记录](docs/完整安装验收v2.0.2.md)。
 
-现有用户可继续使用[完整包 v2.0.0](https://github.com/Gnt191612/xinyu-companion/releases/tag/v2.0.0)配合[桌面修复 v2.0.1](https://github.com/Gnt191612/xinyu-companion/releases/tag/v2.0.1)。比赛期间仅仓库授权用户可下载。
+首次安装请先下载 B3 的[离线整包 v2.0.0](https://github.com/Gnt191612/xinyu-companion/releases/tag/v2.0.0)，已有安装可使用[桌面修订 v2.0.1](https://github.com/Gnt191612/xinyu-companion/releases/tag/v2.0.1)。
 
 当前发行面向 Windows 64 位与 NVIDIA 显卡，需要可用的 NVIDIA 驱动。已验证 RTX 4060 8GB；驱动属于系统组件，安装包不会擅自替换。其他显卡、CPU及干净系统尚未全面验收。新版入口优先用 Edge 独立窗口，缺少 Edge 时尝试默认浏览器。聊天可离线进行。
 
