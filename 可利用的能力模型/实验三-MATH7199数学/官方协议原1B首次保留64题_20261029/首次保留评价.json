@@ -1,0 +1,328 @@
+{
+  "正确数": 50,
+  "总数": 64,
+  "截断": 1,
+  "协议": "原基座，CUDA BF16 SDPA，单样本采样一次，固定种子20261029，温度0.7，top_p1，top_k0，28672新token",
+  "限制": "首次64题保留评价，不用于调参，不代表Math500",
+  "逐条判分": [
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "invalid_generation": "达到生成上限且未结束，按失败计入总分母"
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    }
+  ]
+}

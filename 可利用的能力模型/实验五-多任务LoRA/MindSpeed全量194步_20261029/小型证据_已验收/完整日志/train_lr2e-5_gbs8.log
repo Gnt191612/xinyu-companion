@@ -1,0 +1,1010 @@
+/home/ma-user/anaconda3/envs/PyTorch-2.1.0/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:59: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/anaconda3/envs/PyTorch-2.1.0/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:59: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.0.0/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/anaconda3/envs/PyTorch-2.1.0/lib/python3.10/site-packages/torch_npu/contrib/transfer_to_npu.py:286: ImportWarning: 
+    *************************************************************************************************************
+    The torch.Tensor.cuda and torch.nn.Module.cuda are replaced with torch.Tensor.npu and torch.nn.Module.npu now..
+    The torch.cuda.DoubleTensor is replaced with torch.npu.FloatTensor cause the double type is not supported now..
+    The backend in torch.distributed.init_process_group set to hccl now..
+    The torch.cuda.* and torch.cuda.amp.* are replaced with torch.npu.* and torch.npu.amp.* now..
+    The device parameters have been replaced with npu in the function below:
+    torch.logspace, torch.randint, torch.hann_window, torch.rand, torch.full_like, torch.ones_like, torch.rand_like, torch.randperm, torch.arange, torch.frombuffer, torch.normal, torch._empty_per_channel_affine_quantized, torch.empty_strided, torch.empty_like, torch.scalar_tensor, torch.tril_indices, torch.bartlett_window, torch.ones, torch.sparse_coo_tensor, torch.randn, torch.kaiser_window, torch.tensor, torch.triu_indices, torch.as_tensor, torch.zeros, torch.randint_like, torch.full, torch.eye, torch._sparse_csr_tensor_unsafe, torch.empty, torch._sparse_coo_tensor_unsafe, torch.blackman_window, torch.zeros_like, torch.range, torch.sparse_csr_tensor, torch.randn_like, torch.from_file, torch._cudnn_init_dropout_state, torch._empty_affine_quantized, torch.linspace, torch.hamming_window, torch.empty_quantized, torch._pin_memory, torch.autocast, torch.load, torch.Generator, torch.set_default_device, torch.Tensor.new_empty, torch.Tensor.new_empty_strided, torch.Tensor.new_full, torch.Tensor.new_ones, torch.Tensor.new_tensor, torch.Tensor.new_zeros, torch.Tensor.to, torch.nn.Module.to, torch.nn.Module.to_empty
+    *************************************************************************************************************
+    
+  warnings.warn(msg, ImportWarning)
+/home/ma-user/anaconda3/envs/PyTorch-2.1.0/lib/python3.10/site-packages/torch_npu/contrib/transfer_to_npu.py:247: RuntimeWarning: torch.jit.script and torch.jit.script_method will be disabled by transfer_to_npu, which currently does not support them, if you need to enable them, please do not use transfer_to_npu.
+  warnings.warn(msg, RuntimeWarning)
+Using /home/ma-user/.cache/torch_extensions/py310_cpu as PyTorch extensions root...
+Emitting ninja build file /home/ma-user/.cache/torch_extensions/py310_cpu/adaptive_cp/build.ninja...
+Building extension module adaptive_cp...
+Using envvar MAX_JOBS (4) as the number of workers...
+ninja: no work to do.
+Loading extension module adaptive_cp...
+/home/ma-user/anaconda3/envs/PyTorch-2.1.0/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:59: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/latest owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/anaconda3/envs/PyTorch-2.1.0/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:59: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.0.0/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+using world size: 1, data-parallel size: 1, context-parallel size: 1 tensor-model-parallel size: 1, pipeline-model-parallel size: 1 
+WARNING: Setting args.overlap_p2p_comm to False since non-interleaved schedule does not support overlapping p2p communication
+accumulate and all-reduce gradients in fp32 for bfloat16 data type.
+using torch.bfloat16 for parameters ...
+When context_parallel is not activated, kv_head_repeat_before_uly_alltoall would be set to False for reducing memory usage.
+[INFO] Setting args.create_attention_mask_in_dataloader to False since reset_data=False or alibi_without_flash_attn=False or args.tokenizer_padding_side=right
+------------------------ MindSpeed-LLM Arguments ------------------------
+  accumulate_allreduce_grads_in_fp32 .............. True
+  adam_beta1 ...................................... 0.9
+  adam_beta2 ...................................... 0.95
+  adam_eps ........................................ 1e-08
+  adaptive_cp_dynamic_attn_mask ................... False
+  adaptive_cp_manually_set_mask_list .............. False
+  adaptive_cp_only_reschedule ..................... False
+  adaptive_cp_without_coarse ...................... False
+  adaptive_recompute_device_size .................. -1
+  adaptive_recompute_device_swap .................. False
+  adaptive_recompute_profiling_step ............... 10
+  add_bias_linear ................................. False
+  add_dense_bias .................................. True
+  add_position_embedding .......................... True
+  add_qkv_bias .................................... True
+  add_rmsnorm_offset .............................. False
+  adlr_autoresume ................................. False
+  adlr_autoresume_interval ........................ 1000
+  apply_layernorm_1p .............................. False
+  apply_query_key_layer_scaling ................... False
+  apply_residual_connection_post_layernorm ........ False
+  apply_rope_fusion ............................... True
+  async_tensor_model_parallel_allreduce ........... True
+  attention_dropout ............................... 0.0
+  attention_mask_on_cpu ........................... False
+  attention_softmax_in_fp32 ....................... True
+  attn_logit_softcapping .......................... None
+  auto_detect_ckpt_format ......................... False
+  barrier_with_L1_time ............................ True
+  bert_binary_head ................................ True
+  bert_embedder_type .............................. megatron
+  bert_load ....................................... None
+  bf16 ............................................ True
+  bias_dropout_fusion ............................. True
+  bias_gelu_fusion ................................ False
+  bias_swiglu_fusion .............................. True
+  biencoder_projection_dim ........................ 0
+  biencoder_shared_query_context_model ............ False
+  block_data_path ................................. None
+  check_for_nan_in_loss_and_grad .................. True
+  ckpt_fully_parallel_save ........................ False
+  ckpt_step ....................................... None
+  classes_fraction ................................ 1.0
+  clip_grad ....................................... 1.0
+  clone_scatter_output_in_embedding ............... True
+  consumed_train_samples .......................... 0
+  consumed_valid_samples .......................... 0
+  context_parallel_algo ........................... ulysses_cp_algo
+  context_parallel_size ........................... 1
+  cp_attention_mask_type .......................... causal
+  cp_window_size .................................. 1
+  create_attention_mask_in_dataloader ............. False
+  data_cache_path ................................. None
+  data_parallel_random_init ....................... False
+  data_parallel_size .............................. 1
+  data_path ....................................... ['/tmp/lab5_full_course_20261029/实验五/运行/cache/sft']
+  data_per_class_fraction ......................... 1.0
+  data_sharding ................................... True
+  dataloader_type ................................. single
+  decoder_num_layers .............................. None
+  decoder_seq_length .............................. None
+  decoupled_lr .................................... None
+  decoupled_min_lr ................................ None
+  delay_grad_reduce ............................... True
+  delay_param_gather .............................. False
+  dim_model_base .................................. None
+  dino_bottleneck_size ............................ 256
+  dino_freeze_last_layer .......................... 1
+  dino_head_hidden_size ........................... 2048
+  dino_local_crops_number ......................... 10
+  dino_local_img_size ............................. 96
+  dino_norm_last_layer ............................ False
+  dino_teacher_temp ............................... 0.07
+  dino_warmup_teacher_temp ........................ 0.04
+  dino_warmup_teacher_temp_epochs ................. 30
+  dist_ckpt_format ................................ torch_dist
+  distribute_saved_activations .................... False
+  distributed_backend ............................. nccl
+  distributed_timeout_minutes ..................... 45
+  dpo_beta ........................................ 0.1
+  dpo_label_smoothing ............................. 0.0
+  dpo_loss_type ................................... sigmoid
+  embed_layernorm ................................. False
+  embedding_multiplier_scale ...................... 1.0
+  embedding_path .................................. None
+  empty_unused_memory_level ....................... 0
+  enable_hbmfault_repair .......................... False
+  enable_high_availability ........................ False
+  enable_one_logger ............................... False
+  enable_recompute_layers_per_pp_rank ............. False
+  enable_token_rearrange_opt ...................... False
+  enable_worker_reboot ............................ False
+  encoder_num_layers .............................. 26
+  encoder_seq_length .............................. 4096
+  end_weight_decay ................................ 0.1
+  eod_mask_loss ................................... False
+  eval_interval ................................... 1000
+  eval_iters ...................................... 0
+  evidence_data_path .............................. None
+  exit_duration_in_mins ........................... None
+  exit_interval ................................... None
+  exit_on_missing_checkpoint ...................... False
+  exit_signal_handler ............................. False
+  expert_interval ................................. 1
+  expert_model_parallel_size ...................... 1
+  ffn_hidden_size ................................. 6144
+  fill_neg_inf .................................... False
+  finetune ........................................ True
+  first_k_dense_replace ........................... None
+  fp16 ............................................ False
+  fp16_lm_cross_entropy ........................... False
+  fp32_residual_connection ........................ False
+  fp8 ............................................. None
+  fp8_amax_compute_algo ........................... most_recent
+  fp8_amax_history_len ............................ 1
+  fp8_interval .................................... 1
+  fp8_margin ...................................... 0
+  fp8_wgrad ....................................... True
+  full_shuffle_instruction_dataset ................ False
+  geglu ........................................... False
+  gelu_tanh ....................................... False
+  global_batch_size ............................... 8
+  gradient_accumulation_fusion .................... False
+  group_query_attention ........................... True
+  head_lr_mult .................................... 1.0
+  hidden_dropout .................................. 0.0
+  hidden_size ..................................... 1536
+  high_freq_factor ................................ None
+  hysteresis ...................................... 2
+  ict_head_size ................................... None
+  ict_load ........................................ None
+  img_h ........................................... 224
+  img_w ........................................... 224
+  indexer_batch_size .............................. 128
+  indexer_log_interval ............................ 1000
+  inference_batch_times_seqlen_threshold .......... 512
+  init_method_std ................................. 0.02
+  init_method_xavier_uniform ...................... False
+  initial_loss_scale .............................. 4294967296
+  input_embeds_norm ............................... False
+  input_jitter .................................... True
+  input_layernorm_in_fp32 ......................... False
+  interleave_sliding_window ....................... None
+  is_instruction_dataset .......................... True
+  is_pairwise_dataset ............................. False
+  iter_per_epoch .................................. 1250
+  jit_compile ..................................... False
+  kv_channels ..................................... 128
+  kv_head_repeat_before_uly_alltoall .............. False
+  kv_lora_rank .................................... None
+  lazy_mpu_init ................................... None
+  load ............................................ /tmp/lab5_full_course_20261029/实验五/运行/mcore_base
+  load_checkpoint_loosely ......................... False
+  local_rank ...................................... None
+  log_batch_size_to_tensorboard ................... False
+  log_interval .................................... 1
+  log_learning_rate_to_tensorboard ................ True
+  log_loss_scale_to_tensorboard ................... True
+  log_memory_to_tensorboard ....................... False
+  log_num_zeros_in_grad ........................... False
+  log_params_norm ................................. False
+  log_progress .................................... False
+  log_throughput .................................. False
+  log_timers_to_tensorboard ....................... False
+  log_validation_ppl_to_tensorboard ............... False
+  log_world_size_to_tensorboard ................... False
+  lora_alpha ...................................... 32
+  lora_fusion ..................................... False
+  lora_load ....................................... None
+  lora_modules_to_save ............................ None
+  lora_r .......................................... 16
+  lora_register_forward_hook ...................... ['word_embeddings', 'input_layernorm']
+  lora_target_modules ............................. []
+  loss_scale ...................................... 1.0
+  loss_scale_window ............................... 1000
+  low_freq_factor ................................. None
+  lr .............................................. 2e-05
+  lr_decay_iters .................................. None
+  lr_decay_samples ................................ None
+  lr_decay_style .................................. cosine
+  lr_warmup_fraction .............................. None
+  lr_warmup_init .................................. 0.0
+  lr_warmup_iters ................................. 9
+  lr_warmup_samples ............................... 0
+  make_vocab_size_divisible_by .................... 1
+  manual_gc ....................................... False
+  manual_gc_eval .................................. True
+  manual_gc_interval .............................. 0
+  mask_factor ..................................... 1.0
+  mask_prob ....................................... 0.15
+  mask_type ....................................... random
+  masked_softmax_fusion ........................... False
+  max_position_embeddings ......................... 32768
+  max_tokens_to_oom ............................... 12000
+  merge_file ...................................... None
+  micro_batch_size ................................ 1
+  min_loss_scale .................................. 1.0
+  min_lr .......................................... 1e-06
+  mmap_bin_files .................................. True
+  mock_data ....................................... False
+  moe_allgather_overlap_comm ...................... False
+  moe_alltoall_overlap_comm ....................... False
+  moe_aux_loss_coeff .............................. 0.0
+  moe_comm_aux_loss_coeff ......................... 0.0
+  moe_device_level_aux_loss_coeff ................. 0.0
+  moe_expert_capacity_factor ...................... None
+  moe_grouped_gemm ................................ False
+  moe_input_jitter_eps ............................ None
+  moe_intermediate_size ........................... None
+  moe_layer_freq .................................. None
+  moe_pad_expert_input_to_capacity ................ False
+  moe_per_layer_logging ........................... False
+  moe_permutation_async_comm ...................... False
+  moe_router_load_balancing_type .................. aux_loss
+  moe_router_topk ................................. 2
+  moe_token_dispatcher_type ....................... allgather
+  moe_token_drop_policy ........................... probs
+  moe_token_dropping .............................. False
+  moe_tp_extend_ep ................................ False
+  moe_train_capacity_factor ....................... 1.0
+  moe_without_activation .......................... False
+  moe_z_loss_coeff ................................ 0.0
+  multi_head_latent_attention ..................... False
+  n_shared_experts ................................ None
+  nccl_communicator_config_path ................... None
+  next_tockens .................................... 0
+  no_load_optim ................................... True
+  no_load_rng ..................................... True
+  no_persist_layer_norm ........................... False
+  no_post_layer_norm .............................. False
+  no_save_optim ................................... True
+  no_save_rng ..................................... True
+  no_shared_storage ............................... False
+  no_shuffle ...................................... False
+  noisy_gate_policy ............................... None
+  noop_layers ..................................... None
+  norm_epsilon .................................... 1e-05
+  norm_topk_prob .................................. False
+  normalization ................................... RMSNorm
+  num_attention_heads ............................. 12
+  num_channels .................................... 3
+  num_classes ..................................... 1000
+  num_experts ..................................... None
+  num_layer_list .................................. None
+  num_layers ...................................... 26
+  num_layers_per_virtual_pipeline_stage ........... None
+  num_query_groups ................................ 6
+  num_workers ..................................... 2
+  one_logger_entity ............................... hwinf_dcm
+  one_logger_project .............................. e2e-tracking
+  one_logger_run_name ............................. None
+  onnx_safe ....................................... None
+  openai_gelu ..................................... False
+  optimizer ....................................... adam
+  original_max_position_embeddings ................ None
+  output_bert_embeddings .......................... False
+  output_layer_slice_num .......................... 1
+  output_logit_softcapping ........................ None
+  output_multiplier_scale ......................... None
+  overlap_grad_reduce ............................. False
+  overlap_p2p_comm ................................ False
+  overlap_param_gather ............................ False
+  override_opt_param_scheduler .................... False
+  pad_to_multiple_of .............................. 8
+  padded_vocab_size ............................... 153376
+  params_dtype .................................... torch.bfloat16
+  patch_dim ....................................... 16
+  perform_initialization .......................... True
+  pipeline_model_parallel_size .................... 1
+  pipeline_model_parallel_split_rank .............. None
+  position_embedding_type ......................... rope
+  post_norm ....................................... False
+  pre_tockens ..................................... 65536
+  pref_ftx ........................................ 0.0
+  pretrained_checkpoint ........................... None
+  profile ......................................... False
+  profile_level ................................... level0
+  profile_ranks ................................... [-1]
+  profile_record_shapes ........................... False
+  profile_save_path ............................... ./profile_dir
+  profile_step_end ................................ 12
+  profile_step_start .............................. 10
+  profile_with_cpu ................................ False
+  profile_with_memory ............................. False
+  profile_with_stack .............................. False
+  prompt_type ..................................... None
+  q_lora_rank ..................................... None
+  qk_layernorm .................................... False
+  qk_nope_head_dim ................................ None
+  qk_rope_head_dim ................................ None
+  query_in_block_prob ............................. 0.1
+  query_pre_attn_scalar ........................... None
+  rampup_batch_size ............................... None
+  rank ............................................ 0
+  recompute_activation_function ................... False
+  recompute_activation_function_num_layers ........ None
+  recompute_granularity ........................... full
+  recompute_in_advance ............................ False
+  recompute_in_bubble ............................. False
+  recompute_method ................................ block
+  recompute_num_layers ............................ 26
+  reduce_recompute_for_last_chunk ................. False
+  ref_model ....................................... None
+  reset_attention_mask ............................ False
+  reset_position_ids .............................. False
+  retriever_report_topk_accuracies ................ []
+  retriever_score_scaling ......................... False
+  retriever_seq_length ............................ 256
+  retro_add_retriever ............................. False
+  retro_attention_gate ............................ 1
+  retro_cyclic_train_iters ........................ None
+  retro_encoder_attention_dropout ................. 0.1
+  retro_encoder_hidden_dropout .................... 0.1
+  retro_encoder_layers ............................ 2
+  retro_num_neighbors ............................. 2
+  retro_num_retrieved_chunks ...................... 2
+  retro_project_dir ............................... None
+  retro_verify_neighbor_count ..................... True
+  reuse_fp32_param ................................ False
+  rope_scaling_beta_fast .......................... 32
+  rope_scaling_beta_slow .......................... 1
+  rope_scaling_factor ............................. 1.0
+  rope_scaling_mscale ............................. 1.0
+  rope_scaling_mscale_all_dim ..................... 0.0
+  rope_scaling_original_max_position_embeddings ... None
+  rope_scaling_type ............................... None
+  rotary_base ..................................... 4000000.0
+  rotary_interleaved .............................. False
+  rotary_percent .................................. 1.0
+  rotary_seq_len_interpolation_factor ............. None
+  routed_scaling_factor ........................... None
+  sample_rate ..................................... 1.0
+  save ............................................ /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8
+  save_interval ................................... 25
+  scale_depth ..................................... None
+  scale_emb ....................................... None
+  scatter_gather_tensors_in_pipeline .............. True
+  seed ............................................ 42
+  seq_aux ......................................... False
+  seq_length ...................................... 4096
+  sequence_parallel ............................... False
+  sgd_momentum .................................... 0.9
+  shape_order ..................................... SBH
+  shared_expert_gate .............................. False
+  shared_expert_gate_output_dimension ............. 1
+  short_seq_prob .................................. 0.1
+  skip_bias_add ................................... True
+  skip_train ...................................... False
+  sliding_window .................................. None
+  sparse_mode ..................................... 0
+  spec ............................................ None
+  split ........................................... 100,0,0
+  square_alibi_mask ............................... False
+  squared_relu .................................... False
+  stage ........................................... sft
+  standalone_embedding_stage ...................... False
+  start_weight_decay .............................. 0.1
+  swap_attention .................................. False
+  swap_modules .................................... None
+  swiglu .......................................... True
+  swin_backbone_type .............................. tiny
+  tensor_model_parallel_size ...................... 1
+  tensorboard_dir ................................. None
+  tensorboard_log_interval ........................ 1
+  tensorboard_queue_size .......................... 1000
+  test_data_path .................................. None
+  test_mode ....................................... False
+  timing_log_level ................................ 0
+  timing_log_option ............................... minmax
+  titles_data_path ................................ None
+  tokenizer_kwargs ................................ None
+  tokenizer_model ................................. None
+  tokenizer_name_or_path .......................... /tmp/lab5_full_effective_20261029
+  tokenizer_not_use_fast .......................... False
+  tokenizer_padding_side .......................... right
+  tokenizer_type .................................. PretrainedFromHF
+  topk_group ...................................... None
+  tp_comm_bulk_dgrad .............................. True
+  tp_comm_bulk_wgrad .............................. True
+  tp_comm_overlap ................................. False
+  tp_comm_overlap_ag .............................. True
+  tp_comm_overlap_cfg ............................. None
+  tp_comm_overlap_rs .............................. True
+  tp_comm_split_ag ................................ True
+  tp_comm_split_rs ................................ True
+  train_data_path ................................. None
+  train_iters ..................................... 194
+  train_samples ................................... None
+  transformer_impl ................................ local
+  transformer_pipeline_model_parallel_size ........ 1
+  ulysses_degree_in_cp ............................ None
+  untie_embeddings_and_output_weights ............. True
+  use_checkpoint_args ............................. False
+  use_checkpoint_opt_param_scheduler .............. False
+  use_cp_send_recv_overlap ........................ False
+  use_cpu_initialization .......................... None
+  use_deter_comp .................................. False
+  use_dist_ckpt ................................... False
+  use_distributed_optimizer ....................... False
+  use_flash_attn .................................. True
+  use_fused_moe_token_permute_and_unpermute ....... False
+  use_fused_ring_attention_update ................. False
+  use_fused_rmsnorm ............................... False
+  use_fused_rotary_pos_emb ........................ False
+  use_fused_swiglu ................................ False
+  use_glm_rope .................................... False
+  use_mc2 ......................................... False
+  use_mcore_models ................................ True
+  use_nanopipe .................................... False
+  use_one_sent_docs ............................... False
+  use_ring_exchange_p2p ........................... False
+  use_rotary_position_embeddings .................. True
+  v_head_dim ...................................... None
+  valid_data_path ................................. None
+  variable_seq_lengths ............................ False
+  virtual_pipeline_model_parallel_size ............ None
+  vision_backbone_type ............................ vit
+  vision_pretraining .............................. False
+  vision_pretraining_type ......................... classify
+  vocab_extra_ids ................................. 0
+  vocab_file ...................................... None
+  vocab_size ...................................... 153376
+  wandb_exp_name .................................. 
+  wandb_project ................................... 
+  wandb_save_dir .................................. 
+  weight_decay .................................... 0.1
+  weight_decay_incr_style ......................... constant
+  world_size ...................................... 1
+  yaml_cfg ........................................ None
+-------------------- end of MindSpeed-LLM Arguments ---------------------
+setting number of micro-batches to constant 8
+ > building PretrainFromHF tokenizer. Vocab file is un-used, loading tokenizer from pre-trained model
+> initializing torch distributed ...
+/usr/local/Ascend/ascend-toolkit/8.0.0/python/site-packages/tbe/tvm/contrib/ccec.py:866: DeprecationWarning: invalid escape sequence '\L'
+  if not dirpath.find("AppData\Local\Temp"):
+/usr/local/Ascend/ascend-toolkit/latest/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: DeprecationWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/ascend-toolkit/latest/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: DeprecationWarning: invalid escape sequence '\c'
+  """
+all tp groups [[0]]
+all ep groups [[0]]
+all dp groups [[0]]
+all_dp_modulo_exp_group_ranks [[0]]
+all_tensor_and_expert_group_ranks [[0]]
+all_data_parallel_group_ranks_with_cp [[0]]
+> initialized tensor model parallel with size 1
+> initialized pipeline model parallel with size 1
+> setting random seeds to 42 ...
+> compiling dataset index builder ...
+make: Entering directory '/tmp/lab5_full_course_20261029/共享资源/训练工程/MindSpeed-LLM/megatron/core/datasets'
+make: Nothing to be done for 'default'.
+make: Leaving directory '/tmp/lab5_full_course_20261029/共享资源/训练工程/MindSpeed-LLM/megatron/core/datasets'
+>>> done with dataset index builder. Compilation time: 0.101 seconds
+time to initialize megatron (seconds): 60.238
+building GPT model ...
+ > number of parameters on (tensor, pipeline) model parallel rank (0, 0): 1391497728
+INFO:megatron.core.distributed.param_and_grad_buffer:Number of buckets for gradient all-reduce / reduce-scatter: 1
+INFO:megatron.core.distributed.param_and_grad_buffer:Params for bucket 1 (1391497728 elements):
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.25.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.22.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.19.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.16.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.13.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.10.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.8.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.5.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.2.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.17.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.9.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.22.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.19.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.18.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.12.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.10.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.4.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.2.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.1.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.25.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.23.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.16.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.14.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.8.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.6.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.17.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.24.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.21.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.18.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.15.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.12.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.9.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.7.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.4.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.1.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.25.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.16.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.8.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.20.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.17.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.11.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.9.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.3.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.24.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.21.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.15.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.13.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.7.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.5.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.2.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.1.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.23.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.20.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.16.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.14.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.11.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.8.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.6.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.3.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.0.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.24.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.15.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.7.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.1.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.0.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.25.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.19.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.16.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.10.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.8.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.2.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.23.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.21.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.14.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.12.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.6.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.4.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.0.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.18.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.24.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.22.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.19.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.15.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.13.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.10.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.7.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.5.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.25.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.23.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.14.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.6.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.24.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.18.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.17.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.15.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.9.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.7.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.22.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.20.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.13.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.11.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.5.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.3.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.23.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.21.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.17.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.14.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.12.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.9.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.6.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.4.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.0.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.22.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.13.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.5.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.2.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.1.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.23.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.16.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.14.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.8.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.6.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.0.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.21.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.19.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.18.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.12.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.10.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.4.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.1.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.0.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.25.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.22.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.20.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.16.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.13.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.11.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.8.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.5.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.3.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.21.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.12.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.4.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.24.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.22.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.15.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.13.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.7.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.5.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.1.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.final_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.20.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.17.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.11.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.9.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.3.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.0.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.24.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.21.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.19.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.18.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.15.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.12.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.10.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.7.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.4.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.2.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.20.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.11.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.3.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.23.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.21.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.14.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.12.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.6.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.4.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.0.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.embedding.word_embeddings.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.25.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.19.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.18.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.16.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.10.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.8.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.17.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.output_layer.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.23.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.20.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.14.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.11.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.9.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.6.self_attention.linear_qkv.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.3.mlp.linear_fc1.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.2.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.19.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.18.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.10.self_attention.linear_proj.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.2.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.1.input_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.25.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.22.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.20.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.13.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.11.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.5.mlp.linear_fc2.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.3.self_attention.linear_qkv.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.24.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.17.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.15.self_attention.linear_proj.bias
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.9.pre_mlp_layernorm.weight
+INFO:megatron.core.distributed.param_and_grad_buffer:    module.decoder.layers.7.self_attention.linear_proj.bias
+INFO:megatron.core.optimizer:Setting up optimizer with OptimizerConfig(optimizer='adam', lr=2e-05, min_lr=1e-06, decoupled_lr=None, decoupled_min_lr=None, weight_decay=0.1, fp16=False, bf16=True, params_dtype=torch.bfloat16, loss_scale=1.0, initial_loss_scale=4294967296, min_loss_scale=1.0, loss_scale_window=1000, hysteresis=2, adam_beta1=0.9, adam_beta2=0.95, adam_eps=1e-08, sgd_momentum=0.9, use_distributed_optimizer=False, overlap_grad_reduce=False, overlap_param_gather=False, clip_grad=1.0, log_num_zeros_in_grad=False, barrier_with_L1_time=True, timers=<megatron.core.timers.Timers object at 0xfffcc824de40>)
+> learning rate decay style: cosine
+ loading checkpoint from /tmp/lab5_full_course_20261029/实验五/运行/mcore_base at iteration 1
+could not find arguments in the checkpoint ...
+ checkpoint version 3.0
+  successfully loaded checkpoint from /tmp/lab5_full_course_20261029/实验五/运行/mcore_base [ t 0, p 0 ] at iteration 0
+(min, max) time across ranks (ms):
+    load-checkpoint ................................: (3595.57, 3595.57)
+[after model, optimizer, and learning rate scheduler are built] datetime: 2026-10-29 15:35:28 
+> building train, validation, and test datasets ...
+ > datasets target sizes (minimum size):
+    train:      1552
+    validation: 0
+    test:       0
+INFO:megatron.core.datasets.blended_megatron_dataset_config:mock = False
+INFO:megatron.core.datasets.blended_megatron_dataset_config:Let split_matrix = [(0, 1.0), None, None]
+> building train, validation, and test datasets for GPT ...
+ > building PretrainFromHF tokenizer. Vocab file is un-used, loading tokenizer from pre-trained model
+INFO:megatron.core.datasets.indexed_dataset:Load the _IndexReader from /tmp/lab5_full_course_20261029/实验五/运行/cache/sft_packed_input_ids_document.idx
+INFO:megatron.core.datasets.indexed_dataset:	Extract the sequence lengths
+INFO:megatron.core.datasets.indexed_dataset:	Extract the sequence pointers
+INFO:megatron.core.datasets.indexed_dataset:	Extract the document indices
+INFO:megatron.core.datasets.indexed_dataset:> total number of sequences: 1548
+INFO:megatron.core.datasets.indexed_dataset:> total number of documents: 1548
+INFO:megatron.core.datasets.indexed_dataset:Load the _IndexReader from /tmp/lab5_full_course_20261029/实验五/运行/cache/sft_packed_labels_document.idx
+INFO:megatron.core.datasets.indexed_dataset:	Extract the sequence lengths
+INFO:megatron.core.datasets.indexed_dataset:	Extract the sequence pointers
+INFO:megatron.core.datasets.indexed_dataset:	Extract the document indices
+INFO:megatron.core.datasets.indexed_dataset:> total number of sequences: 1548
+INFO:megatron.core.datasets.indexed_dataset:> total number of documents: 1548
+INFO:megatron.core.datasets.indexed_dataset:Load the _IndexReader from /tmp/lab5_full_course_20261029/实验五/运行/cache/sft_packed_attention_mask_document.idx
+INFO:megatron.core.datasets.indexed_dataset:	Extract the sequence lengths
+INFO:megatron.core.datasets.indexed_dataset:	Extract the sequence pointers
+INFO:megatron.core.datasets.indexed_dataset:	Extract the document indices
+INFO:megatron.core.datasets.indexed_dataset:> total number of sequences: 1548
+INFO:megatron.core.datasets.indexed_dataset:> total number of documents: 1548
+ > dataset split:
+    train:
+     document indices in [0, 1548) total of 1548 documents
+    validation:
+     document indices in [1548, 1548) total of 0 documents
+    test:
+     document indices in [1548, 1548) total of 0 documents
+INFO:megatron.core.datasets.indexed_dataset:Load the _IndexReader from /tmp/lab5_full_course_20261029/实验五/运行/cache/sft_packed_input_ids_document.idx
+INFO:megatron.core.datasets.indexed_dataset:	Extract the sequence lengths
+INFO:megatron.core.datasets.indexed_dataset:	Extract the sequence pointers
+INFO:megatron.core.datasets.indexed_dataset:	Extract the document indices
+INFO:megatron.core.datasets.indexed_dataset:> total number of sequences: 1548
+INFO:megatron.core.datasets.indexed_dataset:> total number of documents: 1548
+INFO:megatron.core.datasets.indexed_dataset:Load the _IndexReader from /tmp/lab5_full_course_20261029/实验五/运行/cache/sft_packed_labels_document.idx
+INFO:megatron.core.datasets.indexed_dataset:	Extract the sequence lengths
+INFO:megatron.core.datasets.indexed_dataset:	Extract the sequence pointers
+INFO:megatron.core.datasets.indexed_dataset:	Extract the document indices
+INFO:megatron.core.datasets.indexed_dataset:> total number of sequences: 1548
+INFO:megatron.core.datasets.indexed_dataset:> total number of documents: 1548
+INFO:megatron.core.datasets.indexed_dataset:Load the _IndexReader from /tmp/lab5_full_course_20261029/实验五/运行/cache/sft_packed_attention_mask_document.idx
+INFO:megatron.core.datasets.indexed_dataset:	Extract the sequence lengths
+INFO:megatron.core.datasets.indexed_dataset:	Extract the sequence pointers
+INFO:megatron.core.datasets.indexed_dataset:	Extract the document indices
+INFO:megatron.core.datasets.indexed_dataset:> total number of sequences: 1548
+INFO:megatron.core.datasets.indexed_dataset:> total number of documents: 1548
+ > WARNING: could not find index map files, building the indices on rank 0 ...
+ > elasped time to build and save shuffle-idx and sample-idx mapping (seconds): 0.001362
+[W compiler_depend.ts:70] Warning: Warning: The torch.npu.*DtypeTensor constructors are no longer recommended. It's best to use methods such as torch.tensor(data, dtype=*, device='npu') to create tensors. (function operator())
+ > loading shuffle-idx mapping from /tmp/lab5_full_course_20261029/实验五/运行/cache/sft_train_indexmap_1552ns_42s_decoder_packed_shuffle_idx.npy
+    loaded indexed file in 0.001 seconds
+> finished creating GPT datasets ...
+[after dataloaders are built] datetime: 2026-10-29 15:35:31 
+done with setup ...
+(min, max) time across ranks (ms):
+    model-and-optimizer-setup ......................: (4457.00, 4457.00)
+    train/valid/test-data-iterators-setup ..........: (2351.13, 2351.13)
+training ...
+/home/ma-user/anaconda3/envs/PyTorch-2.1.0/lib/python3.10/site-packages/torch_npu/contrib/transfer_to_npu.py:152: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:261.)
+  return fn(*args, **kwargs)
+[before the start of training step] datetime: 2026-10-29 15:35:31 
+/home/ma-user/anaconda3/envs/PyTorch-2.1.0/lib/python3.10/site-packages/torch_npu/contrib/transfer_to_npu.py:152: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:261.)
+  return fn(*args, **kwargs)
+WARNING:megatron.core.models.common.embeddings.rotary_pos_embedding:Setting apply_rope_fusion to false because its implementation is not included in Apex. Try upgrading to the latest version
+[W compiler_depend.ts:133] Warning: Warning: Device do not support double dtype now, dtype cast repalce with float. (function operator())
+[W compiler_depend.ts:103] Warning: Non finite check and unscale on NPU device! (function operator())
+ [2026-10-29 15:35:44] iteration        1/     194 | consumed samples:            8 | elapsed time per iteration (ms): 13548.3 | learning rate: 2.222222E-06 | global batch size:     8 | lm loss: 1.672083E-01 | loss scale: 1.0 | grad norm: 39.042 | number of skipped iterations:   0 | number of nan iterations:   0 |
+[Rank 0] (after 1 iterations) memory (MB) | allocated: 23904.369140625 | max allocated: 24801.42236328125 | reserved: 25348.0 | max reserved: 25348.0
+ [2026-10-29 15:35:48] iteration        2/     194 | consumed samples:           16 | elapsed time per iteration (ms): 3510.0 | learning rate: 4.444444E-06 | global batch size:     8 | lm loss: 2.380892E-01 | loss scale: 1.0 | grad norm: 41.102 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:35:51] iteration        3/     194 | consumed samples:           24 | elapsed time per iteration (ms): 3500.8 | learning rate: 6.666667E-06 | global batch size:     8 | lm loss: 1.110202E-01 | loss scale: 1.0 | grad norm: 22.577 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:35:55] iteration        4/     194 | consumed samples:           32 | elapsed time per iteration (ms): 3504.2 | learning rate: 8.888889E-06 | global batch size:     8 | lm loss: 6.261236E-02 | loss scale: 1.0 | grad norm: 12.537 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:35:58] iteration        5/     194 | consumed samples:           40 | elapsed time per iteration (ms): 3497.8 | learning rate: 1.111111E-05 | global batch size:     8 | lm loss: 1.844358E-01 | loss scale: 1.0 | grad norm: 28.012 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:02] iteration        6/     194 | consumed samples:           48 | elapsed time per iteration (ms): 3497.4 | learning rate: 1.333333E-05 | global batch size:     8 | lm loss: 1.004536E-01 | loss scale: 1.0 | grad norm: 19.047 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:05] iteration        7/     194 | consumed samples:           56 | elapsed time per iteration (ms): 3491.1 | learning rate: 1.555556E-05 | global batch size:     8 | lm loss: 9.196104E-02 | loss scale: 1.0 | grad norm: 15.443 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:09] iteration        8/     194 | consumed samples:           64 | elapsed time per iteration (ms): 3489.3 | learning rate: 1.777778E-05 | global batch size:     8 | lm loss: 9.342248E-02 | loss scale: 1.0 | grad norm: 7.096 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:12] iteration        9/     194 | consumed samples:           72 | elapsed time per iteration (ms): 3492.1 | learning rate: 2.000000E-05 | global batch size:     8 | lm loss: 1.205061E-01 | loss scale: 1.0 | grad norm: 16.576 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:16] iteration       10/     194 | consumed samples:           80 | elapsed time per iteration (ms): 3495.2 | learning rate: 1.999863E-05 | global batch size:     8 | lm loss: 1.885762E-01 | loss scale: 1.0 | grad norm: 35.203 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:19] iteration       11/     194 | consumed samples:           88 | elapsed time per iteration (ms): 3497.2 | learning rate: 1.999452E-05 | global batch size:     8 | lm loss: 1.346383E-01 | loss scale: 1.0 | grad norm: 20.098 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:23] iteration       12/     194 | consumed samples:           96 | elapsed time per iteration (ms): 3495.7 | learning rate: 1.998767E-05 | global batch size:     8 | lm loss: 6.158166E-01 | loss scale: 1.0 | grad norm: 50.207 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:26] iteration       13/     194 | consumed samples:          104 | elapsed time per iteration (ms): 3498.1 | learning rate: 1.997809E-05 | global batch size:     8 | lm loss: 2.232155E-01 | loss scale: 1.0 | grad norm: 28.248 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:30] iteration       14/     194 | consumed samples:          112 | elapsed time per iteration (ms): 3492.1 | learning rate: 1.996578E-05 | global batch size:     8 | lm loss: 2.915389E-02 | loss scale: 1.0 | grad norm: 8.462 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:33] iteration       15/     194 | consumed samples:          120 | elapsed time per iteration (ms): 3488.5 | learning rate: 1.995073E-05 | global batch size:     8 | lm loss: 1.157409E-01 | loss scale: 1.0 | grad norm: 16.663 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:37] iteration       16/     194 | consumed samples:          128 | elapsed time per iteration (ms): 3490.3 | learning rate: 1.993296E-05 | global batch size:     8 | lm loss: 3.178080E-02 | loss scale: 1.0 | grad norm: 2.822 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:40] iteration       17/     194 | consumed samples:          136 | elapsed time per iteration (ms): 3494.1 | learning rate: 1.991247E-05 | global batch size:     8 | lm loss: 1.589646E-01 | loss scale: 1.0 | grad norm: 14.250 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:44] iteration       18/     194 | consumed samples:          144 | elapsed time per iteration (ms): 3497.2 | learning rate: 1.988926E-05 | global batch size:     8 | lm loss: 4.178328E-02 | loss scale: 1.0 | grad norm: 5.543 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:47] iteration       19/     194 | consumed samples:          152 | elapsed time per iteration (ms): 3492.9 | learning rate: 1.986335E-05 | global batch size:     8 | lm loss: 1.522814E-01 | loss scale: 1.0 | grad norm: 14.167 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:51] iteration       20/     194 | consumed samples:          160 | elapsed time per iteration (ms): 3488.8 | learning rate: 1.983474E-05 | global batch size:     8 | lm loss: 6.014304E-02 | loss scale: 1.0 | grad norm: 4.512 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:54] iteration       21/     194 | consumed samples:          168 | elapsed time per iteration (ms): 3504.7 | learning rate: 1.980343E-05 | global batch size:     8 | lm loss: 1.104791E-01 | loss scale: 1.0 | grad norm: 9.638 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:36:58] iteration       22/     194 | consumed samples:          176 | elapsed time per iteration (ms): 3498.7 | learning rate: 1.976945E-05 | global batch size:     8 | lm loss: 9.389880E-02 | loss scale: 1.0 | grad norm: 5.365 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:01] iteration       23/     194 | consumed samples:          184 | elapsed time per iteration (ms): 3495.2 | learning rate: 1.973279E-05 | global batch size:     8 | lm loss: 1.052365E-01 | loss scale: 1.0 | grad norm: 6.050 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:05] iteration       24/     194 | consumed samples:          192 | elapsed time per iteration (ms): 3493.4 | learning rate: 1.969346E-05 | global batch size:     8 | lm loss: 1.617083E-01 | loss scale: 1.0 | grad norm: 9.250 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:08] iteration       25/     194 | consumed samples:          200 | elapsed time per iteration (ms): 3498.1 | learning rate: 1.965149E-05 | global batch size:     8 | lm loss: 1.252547E-01 | loss scale: 1.0 | grad norm: 9.826 | number of skipped iterations:   0 | number of nan iterations:   0 |
+saving checkpoint at iteration      25 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8 in torch format
+  successfully saved checkpoint at iteration      25 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8
+(min, max) time across ranks (ms):
+    save-checkpoint ................................: (7737.24, 7737.24)
+ [2026-10-29 15:37:19] iteration       26/     194 | consumed samples:          208 | elapsed time per iteration (ms): 3500.2 | learning rate: 1.960688E-05 | global batch size:     8 | lm loss: 7.740709E-02 | loss scale: 1.0 | grad norm: 3.345 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:23] iteration       27/     194 | consumed samples:          216 | elapsed time per iteration (ms): 3493.3 | learning rate: 1.955964E-05 | global batch size:     8 | lm loss: 3.606537E-02 | loss scale: 1.0 | grad norm: 5.581 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:26] iteration       28/     194 | consumed samples:          224 | elapsed time per iteration (ms): 3496.8 | learning rate: 1.950979E-05 | global batch size:     8 | lm loss: 5.846339E-02 | loss scale: 1.0 | grad norm: 3.633 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:30] iteration       29/     194 | consumed samples:          232 | elapsed time per iteration (ms): 3491.3 | learning rate: 1.945734E-05 | global batch size:     8 | lm loss: 5.822743E-02 | loss scale: 1.0 | grad norm: 3.741 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:33] iteration       30/     194 | consumed samples:          240 | elapsed time per iteration (ms): 3501.9 | learning rate: 1.940230E-05 | global batch size:     8 | lm loss: 8.501967E-02 | loss scale: 1.0 | grad norm: 11.889 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:37] iteration       31/     194 | consumed samples:          248 | elapsed time per iteration (ms): 3495.9 | learning rate: 1.934470E-05 | global batch size:     8 | lm loss: 8.027053E-02 | loss scale: 1.0 | grad norm: 5.244 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:40] iteration       32/     194 | consumed samples:          256 | elapsed time per iteration (ms): 3492.8 | learning rate: 1.928455E-05 | global batch size:     8 | lm loss: 5.531303E-02 | loss scale: 1.0 | grad norm: 8.504 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:44] iteration       33/     194 | consumed samples:          264 | elapsed time per iteration (ms): 3491.5 | learning rate: 1.922187E-05 | global batch size:     8 | lm loss: 4.096363E-02 | loss scale: 1.0 | grad norm: 4.077 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:47] iteration       34/     194 | consumed samples:          272 | elapsed time per iteration (ms): 3491.0 | learning rate: 1.915667E-05 | global batch size:     8 | lm loss: 6.564575E-02 | loss scale: 1.0 | grad norm: 3.850 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:51] iteration       35/     194 | consumed samples:          280 | elapsed time per iteration (ms): 3495.1 | learning rate: 1.908898E-05 | global batch size:     8 | lm loss: 4.927166E-02 | loss scale: 1.0 | grad norm: 5.378 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:54] iteration       36/     194 | consumed samples:          288 | elapsed time per iteration (ms): 3493.9 | learning rate: 1.901880E-05 | global batch size:     8 | lm loss: 5.878086E-02 | loss scale: 1.0 | grad norm: 3.775 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:37:58] iteration       37/     194 | consumed samples:          296 | elapsed time per iteration (ms): 3500.9 | learning rate: 1.894618E-05 | global batch size:     8 | lm loss: 7.176428E-02 | loss scale: 1.0 | grad norm: 2.928 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:01] iteration       38/     194 | consumed samples:          304 | elapsed time per iteration (ms): 3495.3 | learning rate: 1.887111E-05 | global batch size:     8 | lm loss: 1.066368E-01 | loss scale: 1.0 | grad norm: 8.302 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:05] iteration       39/     194 | consumed samples:          312 | elapsed time per iteration (ms): 3496.4 | learning rate: 1.879363E-05 | global batch size:     8 | lm loss: 4.901382E-02 | loss scale: 1.0 | grad norm: 5.065 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:08] iteration       40/     194 | consumed samples:          320 | elapsed time per iteration (ms): 3487.7 | learning rate: 1.871376E-05 | global batch size:     8 | lm loss: 9.083167E-02 | loss scale: 1.0 | grad norm: 5.307 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:12] iteration       41/     194 | consumed samples:          328 | elapsed time per iteration (ms): 3493.3 | learning rate: 1.863153E-05 | global batch size:     8 | lm loss: 3.276131E-02 | loss scale: 1.0 | grad norm: 1.694 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:15] iteration       42/     194 | consumed samples:          336 | elapsed time per iteration (ms): 3492.2 | learning rate: 1.854694E-05 | global batch size:     8 | lm loss: 1.248269E-01 | loss scale: 1.0 | grad norm: 4.256 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:19] iteration       43/     194 | consumed samples:          344 | elapsed time per iteration (ms): 3493.4 | learning rate: 1.846004E-05 | global batch size:     8 | lm loss: 5.308852E-02 | loss scale: 1.0 | grad norm: 5.513 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:22] iteration       44/     194 | consumed samples:          352 | elapsed time per iteration (ms): 3491.5 | learning rate: 1.837084E-05 | global batch size:     8 | lm loss: 3.830762E-02 | loss scale: 1.0 | grad norm: 4.559 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:26] iteration       45/     194 | consumed samples:          360 | elapsed time per iteration (ms): 3492.5 | learning rate: 1.827937E-05 | global batch size:     8 | lm loss: 5.912292E-02 | loss scale: 1.0 | grad norm: 3.071 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:29] iteration       46/     194 | consumed samples:          368 | elapsed time per iteration (ms): 3491.2 | learning rate: 1.818566E-05 | global batch size:     8 | lm loss: 5.940775E-02 | loss scale: 1.0 | grad norm: 2.724 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:33] iteration       47/     194 | consumed samples:          376 | elapsed time per iteration (ms): 3494.3 | learning rate: 1.808973E-05 | global batch size:     8 | lm loss: 5.414142E-02 | loss scale: 1.0 | grad norm: 5.347 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:36] iteration       48/     194 | consumed samples:          384 | elapsed time per iteration (ms): 3492.8 | learning rate: 1.799162E-05 | global batch size:     8 | lm loss: 1.094519E-01 | loss scale: 1.0 | grad norm: 5.377 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:40] iteration       49/     194 | consumed samples:          392 | elapsed time per iteration (ms): 3495.2 | learning rate: 1.789134E-05 | global batch size:     8 | lm loss: 2.118576E-02 | loss scale: 1.0 | grad norm: 2.123 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:43] iteration       50/     194 | consumed samples:          400 | elapsed time per iteration (ms): 3490.9 | learning rate: 1.778893E-05 | global batch size:     8 | lm loss: 5.966307E-02 | loss scale: 1.0 | grad norm: 5.216 | number of skipped iterations:   0 | number of nan iterations:   0 |
+saving checkpoint at iteration      50 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8 in torch format
+  successfully saved checkpoint at iteration      50 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8
+(min, max) time across ranks (ms):
+    save-checkpoint ................................: (7055.03, 7055.03)
+ [2026-10-29 15:38:54] iteration       51/     194 | consumed samples:          408 | elapsed time per iteration (ms): 3493.6 | learning rate: 1.768442E-05 | global batch size:     8 | lm loss: 9.318323E-02 | loss scale: 1.0 | grad norm: 5.571 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:38:57] iteration       52/     194 | consumed samples:          416 | elapsed time per iteration (ms): 3496.1 | learning rate: 1.757784E-05 | global batch size:     8 | lm loss: 8.676634E-02 | loss scale: 1.0 | grad norm: 18.859 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:01] iteration       53/     194 | consumed samples:          424 | elapsed time per iteration (ms): 3497.9 | learning rate: 1.746922E-05 | global batch size:     8 | lm loss: 5.312836E-02 | loss scale: 1.0 | grad norm: 4.934 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:04] iteration       54/     194 | consumed samples:          432 | elapsed time per iteration (ms): 3495.0 | learning rate: 1.735858E-05 | global batch size:     8 | lm loss: 8.456293E-02 | loss scale: 1.0 | grad norm: 7.362 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:08] iteration       55/     194 | consumed samples:          440 | elapsed time per iteration (ms): 3486.2 | learning rate: 1.724597E-05 | global batch size:     8 | lm loss: 1.548917E-01 | loss scale: 1.0 | grad norm: 11.243 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:11] iteration       56/     194 | consumed samples:          448 | elapsed time per iteration (ms): 3491.5 | learning rate: 1.713142E-05 | global batch size:     8 | lm loss: 1.178658E-01 | loss scale: 1.0 | grad norm: 6.005 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:15] iteration       57/     194 | consumed samples:          456 | elapsed time per iteration (ms): 3493.1 | learning rate: 1.701495E-05 | global batch size:     8 | lm loss: 9.783218E-02 | loss scale: 1.0 | grad norm: 8.960 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:18] iteration       58/     194 | consumed samples:          464 | elapsed time per iteration (ms): 3488.0 | learning rate: 1.689660E-05 | global batch size:     8 | lm loss: 8.545518E-02 | loss scale: 1.0 | grad norm: 4.959 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:22] iteration       59/     194 | consumed samples:          472 | elapsed time per iteration (ms): 3489.5 | learning rate: 1.677641E-05 | global batch size:     8 | lm loss: 1.130317E-01 | loss scale: 1.0 | grad norm: 6.520 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:25] iteration       60/     194 | consumed samples:          480 | elapsed time per iteration (ms): 3494.0 | learning rate: 1.665441E-05 | global batch size:     8 | lm loss: 9.836340E-02 | loss scale: 1.0 | grad norm: 6.916 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:29] iteration       61/     194 | consumed samples:          488 | elapsed time per iteration (ms): 3495.6 | learning rate: 1.653063E-05 | global batch size:     8 | lm loss: 4.770827E-02 | loss scale: 1.0 | grad norm: 1.430 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:32] iteration       62/     194 | consumed samples:          496 | elapsed time per iteration (ms): 3494.2 | learning rate: 1.640512E-05 | global batch size:     8 | lm loss: 8.547858E-02 | loss scale: 1.0 | grad norm: 5.679 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:36] iteration       63/     194 | consumed samples:          504 | elapsed time per iteration (ms): 3493.1 | learning rate: 1.627790E-05 | global batch size:     8 | lm loss: 8.083495E-02 | loss scale: 1.0 | grad norm: 7.157 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:39] iteration       64/     194 | consumed samples:          512 | elapsed time per iteration (ms): 3497.5 | learning rate: 1.614902E-05 | global batch size:     8 | lm loss: 6.933275E-02 | loss scale: 1.0 | grad norm: 3.690 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:43] iteration       65/     194 | consumed samples:          520 | elapsed time per iteration (ms): 3486.9 | learning rate: 1.601850E-05 | global batch size:     8 | lm loss: 7.071483E-02 | loss scale: 1.0 | grad norm: 8.585 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:46] iteration       66/     194 | consumed samples:          528 | elapsed time per iteration (ms): 3486.3 | learning rate: 1.588640E-05 | global batch size:     8 | lm loss: 1.878869E-01 | loss scale: 1.0 | grad norm: 16.330 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:50] iteration       67/     194 | consumed samples:          536 | elapsed time per iteration (ms): 3489.6 | learning rate: 1.575274E-05 | global batch size:     8 | lm loss: 1.093735E-01 | loss scale: 1.0 | grad norm: 8.934 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:53] iteration       68/     194 | consumed samples:          544 | elapsed time per iteration (ms): 3489.3 | learning rate: 1.561757E-05 | global batch size:     8 | lm loss: 5.050161E-02 | loss scale: 1.0 | grad norm: 2.562 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:39:57] iteration       69/     194 | consumed samples:          552 | elapsed time per iteration (ms): 3493.1 | learning rate: 1.548092E-05 | global batch size:     8 | lm loss: 6.830662E-02 | loss scale: 1.0 | grad norm: 3.047 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:00] iteration       70/     194 | consumed samples:          560 | elapsed time per iteration (ms): 3489.3 | learning rate: 1.534283E-05 | global batch size:     8 | lm loss: 3.872809E-02 | loss scale: 1.0 | grad norm: 3.792 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:04] iteration       71/     194 | consumed samples:          568 | elapsed time per iteration (ms): 3493.0 | learning rate: 1.520335E-05 | global batch size:     8 | lm loss: 9.933750E-02 | loss scale: 1.0 | grad norm: 7.580 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:07] iteration       72/     194 | consumed samples:          576 | elapsed time per iteration (ms): 3491.1 | learning rate: 1.506252E-05 | global batch size:     8 | lm loss: 8.420613E-02 | loss scale: 1.0 | grad norm: 4.590 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:11] iteration       73/     194 | consumed samples:          584 | elapsed time per iteration (ms): 3487.7 | learning rate: 1.492036E-05 | global batch size:     8 | lm loss: 3.334364E-02 | loss scale: 1.0 | grad norm: 1.567 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:14] iteration       74/     194 | consumed samples:          592 | elapsed time per iteration (ms): 3489.6 | learning rate: 1.477694E-05 | global batch size:     8 | lm loss: 5.214752E-02 | loss scale: 1.0 | grad norm: 4.915 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:17] iteration       75/     194 | consumed samples:          600 | elapsed time per iteration (ms): 3486.4 | learning rate: 1.463227E-05 | global batch size:     8 | lm loss: 2.863761E-01 | loss scale: 1.0 | grad norm: 8.766 | number of skipped iterations:   0 | number of nan iterations:   0 |
+saving checkpoint at iteration      75 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8 in torch format
+  successfully saved checkpoint at iteration      75 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8
+(min, max) time across ranks (ms):
+    save-checkpoint ................................: (7124.13, 7124.13)
+ [2026-10-29 15:40:28] iteration       76/     194 | consumed samples:          608 | elapsed time per iteration (ms): 3492.5 | learning rate: 1.448642E-05 | global batch size:     8 | lm loss: 2.780854E-01 | loss scale: 1.0 | grad norm: 8.522 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:32] iteration       77/     194 | consumed samples:          616 | elapsed time per iteration (ms): 3489.9 | learning rate: 1.433942E-05 | global batch size:     8 | lm loss: 8.409226E-02 | loss scale: 1.0 | grad norm: 10.395 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:35] iteration       78/     194 | consumed samples:          624 | elapsed time per iteration (ms): 3497.2 | learning rate: 1.419131E-05 | global batch size:     8 | lm loss: 6.839021E-02 | loss scale: 1.0 | grad norm: 4.349 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:39] iteration       79/     194 | consumed samples:          632 | elapsed time per iteration (ms): 3491.9 | learning rate: 1.404214E-05 | global batch size:     8 | lm loss: 2.323366E-02 | loss scale: 1.0 | grad norm: 2.697 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:42] iteration       80/     194 | consumed samples:          640 | elapsed time per iteration (ms): 3460.7 | learning rate: 1.389194E-05 | global batch size:     8 | lm loss: 2.021955E-02 | loss scale: 1.0 | grad norm: 0.977 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:46] iteration       81/     194 | consumed samples:          648 | elapsed time per iteration (ms): 3489.9 | learning rate: 1.374077E-05 | global batch size:     8 | lm loss: 1.182418E-01 | loss scale: 1.0 | grad norm: 7.772 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:49] iteration       82/     194 | consumed samples:          656 | elapsed time per iteration (ms): 3490.8 | learning rate: 1.358866E-05 | global batch size:     8 | lm loss: 1.127607E-01 | loss scale: 1.0 | grad norm: 8.558 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:53] iteration       83/     194 | consumed samples:          664 | elapsed time per iteration (ms): 3492.0 | learning rate: 1.343566E-05 | global batch size:     8 | lm loss: 5.136402E-02 | loss scale: 1.0 | grad norm: 1.498 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:56] iteration       84/     194 | consumed samples:          672 | elapsed time per iteration (ms): 3490.4 | learning rate: 1.328182E-05 | global batch size:     8 | lm loss: 9.341469E-02 | loss scale: 1.0 | grad norm: 10.945 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:40:59] iteration       85/     194 | consumed samples:          680 | elapsed time per iteration (ms): 3488.3 | learning rate: 1.312717E-05 | global batch size:     8 | lm loss: 4.614916E-02 | loss scale: 1.0 | grad norm: 1.459 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:03] iteration       86/     194 | consumed samples:          688 | elapsed time per iteration (ms): 3493.4 | learning rate: 1.297176E-05 | global batch size:     8 | lm loss: 6.393313E-02 | loss scale: 1.0 | grad norm: 4.240 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:06] iteration       87/     194 | consumed samples:          696 | elapsed time per iteration (ms): 3493.7 | learning rate: 1.281565E-05 | global batch size:     8 | lm loss: 5.429191E-02 | loss scale: 1.0 | grad norm: 4.628 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:10] iteration       88/     194 | consumed samples:          704 | elapsed time per iteration (ms): 3487.9 | learning rate: 1.265886E-05 | global batch size:     8 | lm loss: 4.380143E-02 | loss scale: 1.0 | grad norm: 4.492 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:13] iteration       89/     194 | consumed samples:          712 | elapsed time per iteration (ms): 3488.0 | learning rate: 1.250145E-05 | global batch size:     8 | lm loss: 1.557605E-01 | loss scale: 1.0 | grad norm: 10.300 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:17] iteration       90/     194 | consumed samples:          720 | elapsed time per iteration (ms): 3492.8 | learning rate: 1.234347E-05 | global batch size:     8 | lm loss: 3.806750E-02 | loss scale: 1.0 | grad norm: 5.535 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:20] iteration       91/     194 | consumed samples:          728 | elapsed time per iteration (ms): 3487.6 | learning rate: 1.218495E-05 | global batch size:     8 | lm loss: 6.935303E-02 | loss scale: 1.0 | grad norm: 2.974 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:24] iteration       92/     194 | consumed samples:          736 | elapsed time per iteration (ms): 3490.8 | learning rate: 1.202595E-05 | global batch size:     8 | lm loss: 4.060664E-02 | loss scale: 1.0 | grad norm: 2.008 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:27] iteration       93/     194 | consumed samples:          744 | elapsed time per iteration (ms): 3490.1 | learning rate: 1.186651E-05 | global batch size:     8 | lm loss: 2.928026E-02 | loss scale: 1.0 | grad norm: 2.424 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:31] iteration       94/     194 | consumed samples:          752 | elapsed time per iteration (ms): 3487.7 | learning rate: 1.170667E-05 | global batch size:     8 | lm loss: 9.245583E-02 | loss scale: 1.0 | grad norm: 8.214 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:34] iteration       95/     194 | consumed samples:          760 | elapsed time per iteration (ms): 3496.2 | learning rate: 1.154648E-05 | global batch size:     8 | lm loss: 2.781590E-02 | loss scale: 1.0 | grad norm: 1.039 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:38] iteration       96/     194 | consumed samples:          768 | elapsed time per iteration (ms): 3493.7 | learning rate: 1.138600E-05 | global batch size:     8 | lm loss: 5.376076E-02 | loss scale: 1.0 | grad norm: 2.494 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:41] iteration       97/     194 | consumed samples:          776 | elapsed time per iteration (ms): 3497.4 | learning rate: 1.122526E-05 | global batch size:     8 | lm loss: 1.322750E-02 | loss scale: 1.0 | grad norm: 2.449 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:45] iteration       98/     194 | consumed samples:          784 | elapsed time per iteration (ms): 3492.7 | learning rate: 1.106431E-05 | global batch size:     8 | lm loss: 1.640171E-01 | loss scale: 1.0 | grad norm: 6.766 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:48] iteration       99/     194 | consumed samples:          792 | elapsed time per iteration (ms): 3489.3 | learning rate: 1.090319E-05 | global batch size:     8 | lm loss: 1.538102E-01 | loss scale: 1.0 | grad norm: 5.160 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:41:52] iteration      100/     194 | consumed samples:          800 | elapsed time per iteration (ms): 3490.0 | learning rate: 1.074196E-05 | global batch size:     8 | lm loss: 5.251892E-02 | loss scale: 1.0 | grad norm: 3.515 | number of skipped iterations:   0 | number of nan iterations:   0 |
+saving checkpoint at iteration     100 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8 in torch format
+  successfully saved checkpoint at iteration     100 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8
+(min, max) time across ranks (ms):
+    save-checkpoint ................................: (7036.28, 7036.28)
+ [2026-10-29 15:42:02] iteration      101/     194 | consumed samples:          808 | elapsed time per iteration (ms): 3495.9 | learning rate: 1.058066E-05 | global batch size:     8 | lm loss: 2.506779E-02 | loss scale: 1.0 | grad norm: 2.801 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:06] iteration      102/     194 | consumed samples:          816 | elapsed time per iteration (ms): 3499.1 | learning rate: 1.041934E-05 | global batch size:     8 | lm loss: 5.519715E-02 | loss scale: 1.0 | grad norm: 2.669 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:09] iteration      103/     194 | consumed samples:          824 | elapsed time per iteration (ms): 3494.4 | learning rate: 1.025804E-05 | global batch size:     8 | lm loss: 6.078434E-02 | loss scale: 1.0 | grad norm: 3.643 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:13] iteration      104/     194 | consumed samples:          832 | elapsed time per iteration (ms): 3490.5 | learning rate: 1.009681E-05 | global batch size:     8 | lm loss: 2.218809E-02 | loss scale: 1.0 | grad norm: 1.183 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:16] iteration      105/     194 | consumed samples:          840 | elapsed time per iteration (ms): 3486.9 | learning rate: 9.935695E-06 | global batch size:     8 | lm loss: 4.989793E-02 | loss scale: 1.0 | grad norm: 2.439 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:20] iteration      106/     194 | consumed samples:          848 | elapsed time per iteration (ms): 3491.3 | learning rate: 9.774744E-06 | global batch size:     8 | lm loss: 1.279908E-01 | loss scale: 1.0 | grad norm: 4.611 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:23] iteration      107/     194 | consumed samples:          856 | elapsed time per iteration (ms): 3489.5 | learning rate: 9.614002E-06 | global batch size:     8 | lm loss: 6.052618E-02 | loss scale: 1.0 | grad norm: 4.511 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:27] iteration      108/     194 | consumed samples:          864 | elapsed time per iteration (ms): 3495.3 | learning rate: 9.453515E-06 | global batch size:     8 | lm loss: 2.090908E-02 | loss scale: 1.0 | grad norm: 2.186 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:30] iteration      109/     194 | consumed samples:          872 | elapsed time per iteration (ms): 3491.4 | learning rate: 9.293331E-06 | global batch size:     8 | lm loss: 3.070037E-02 | loss scale: 1.0 | grad norm: 1.967 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:34] iteration      110/     194 | consumed samples:          880 | elapsed time per iteration (ms): 3490.0 | learning rate: 9.133494E-06 | global batch size:     8 | lm loss: 4.713982E-02 | loss scale: 1.0 | grad norm: 3.954 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:37] iteration      111/     194 | consumed samples:          888 | elapsed time per iteration (ms): 3494.6 | learning rate: 8.974051E-06 | global batch size:     8 | lm loss: 6.434163E-02 | loss scale: 1.0 | grad norm: 2.136 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:41] iteration      112/     194 | consumed samples:          896 | elapsed time per iteration (ms): 3489.2 | learning rate: 8.815049E-06 | global batch size:     8 | lm loss: 3.976745E-02 | loss scale: 1.0 | grad norm: 1.776 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:44] iteration      113/     194 | consumed samples:          904 | elapsed time per iteration (ms): 3494.7 | learning rate: 8.656532E-06 | global batch size:     8 | lm loss: 3.300518E-02 | loss scale: 1.0 | grad norm: 1.337 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:48] iteration      114/     194 | consumed samples:          912 | elapsed time per iteration (ms): 3492.0 | learning rate: 8.498547E-06 | global batch size:     8 | lm loss: 8.890605E-02 | loss scale: 1.0 | grad norm: 3.313 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:51] iteration      115/     194 | consumed samples:          920 | elapsed time per iteration (ms): 3493.9 | learning rate: 8.341139E-06 | global batch size:     8 | lm loss: 7.685376E-02 | loss scale: 1.0 | grad norm: 5.426 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:55] iteration      116/     194 | consumed samples:          928 | elapsed time per iteration (ms): 3490.1 | learning rate: 8.184354E-06 | global batch size:     8 | lm loss: 4.749318E-02 | loss scale: 1.0 | grad norm: 2.971 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:42:58] iteration      117/     194 | consumed samples:          936 | elapsed time per iteration (ms): 3490.1 | learning rate: 8.028236E-06 | global batch size:     8 | lm loss: 5.379865E-02 | loss scale: 1.0 | grad norm: 3.131 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:02] iteration      118/     194 | consumed samples:          944 | elapsed time per iteration (ms): 3493.3 | learning rate: 7.872831E-06 | global batch size:     8 | lm loss: 6.352937E-02 | loss scale: 1.0 | grad norm: 2.190 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:05] iteration      119/     194 | consumed samples:          952 | elapsed time per iteration (ms): 3486.5 | learning rate: 7.718184E-06 | global batch size:     8 | lm loss: 4.271101E-02 | loss scale: 1.0 | grad norm: 3.382 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:09] iteration      120/     194 | consumed samples:          960 | elapsed time per iteration (ms): 3487.5 | learning rate: 7.564339E-06 | global batch size:     8 | lm loss: 5.681852E-02 | loss scale: 1.0 | grad norm: 2.772 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:12] iteration      121/     194 | consumed samples:          968 | elapsed time per iteration (ms): 3495.2 | learning rate: 7.411340E-06 | global batch size:     8 | lm loss: 4.081093E-02 | loss scale: 1.0 | grad norm: 3.206 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:16] iteration      122/     194 | consumed samples:          976 | elapsed time per iteration (ms): 3491.0 | learning rate: 7.259232E-06 | global batch size:     8 | lm loss: 7.704567E-02 | loss scale: 1.0 | grad norm: 3.089 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:19] iteration      123/     194 | consumed samples:          984 | elapsed time per iteration (ms): 3493.8 | learning rate: 7.108059E-06 | global batch size:     8 | lm loss: 5.132203E-02 | loss scale: 1.0 | grad norm: 4.520 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:23] iteration      124/     194 | consumed samples:          992 | elapsed time per iteration (ms): 3485.7 | learning rate: 6.957863E-06 | global batch size:     8 | lm loss: 8.287287E-02 | loss scale: 1.0 | grad norm: 3.166 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:26] iteration      125/     194 | consumed samples:         1000 | elapsed time per iteration (ms): 3490.0 | learning rate: 6.808690E-06 | global batch size:     8 | lm loss: 5.992017E-02 | loss scale: 1.0 | grad norm: 4.350 | number of skipped iterations:   0 | number of nan iterations:   0 |
+saving checkpoint at iteration     125 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8 in torch format
+  successfully saved checkpoint at iteration     125 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8
+(min, max) time across ranks (ms):
+    save-checkpoint ................................: (6841.01, 6841.01)
+ [2026-10-29 15:43:37] iteration      126/     194 | consumed samples:         1008 | elapsed time per iteration (ms): 3503.1 | learning rate: 6.660580E-06 | global batch size:     8 | lm loss: 2.906602E-02 | loss scale: 1.0 | grad norm: 1.908 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:40] iteration      127/     194 | consumed samples:         1016 | elapsed time per iteration (ms): 3489.7 | learning rate: 6.513578E-06 | global batch size:     8 | lm loss: 2.397241E-02 | loss scale: 1.0 | grad norm: 1.363 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:44] iteration      128/     194 | consumed samples:         1024 | elapsed time per iteration (ms): 3492.3 | learning rate: 6.367725E-06 | global batch size:     8 | lm loss: 7.894886E-02 | loss scale: 1.0 | grad norm: 2.305 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:47] iteration      129/     194 | consumed samples:         1032 | elapsed time per iteration (ms): 3493.4 | learning rate: 6.223064E-06 | global batch size:     8 | lm loss: 3.345013E-02 | loss scale: 1.0 | grad norm: 2.242 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:51] iteration      130/     194 | consumed samples:         1040 | elapsed time per iteration (ms): 3490.4 | learning rate: 6.079637E-06 | global batch size:     8 | lm loss: 1.109182E-01 | loss scale: 1.0 | grad norm: 2.935 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:54] iteration      131/     194 | consumed samples:         1048 | elapsed time per iteration (ms): 3491.6 | learning rate: 5.937484E-06 | global batch size:     8 | lm loss: 2.520696E-02 | loss scale: 1.0 | grad norm: 2.015 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:43:58] iteration      132/     194 | consumed samples:         1056 | elapsed time per iteration (ms): 3494.6 | learning rate: 5.796646E-06 | global batch size:     8 | lm loss: 3.576235E-02 | loss scale: 1.0 | grad norm: 2.417 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:01] iteration      133/     194 | consumed samples:         1064 | elapsed time per iteration (ms): 3492.5 | learning rate: 5.657165E-06 | global batch size:     8 | lm loss: 5.226168E-02 | loss scale: 1.0 | grad norm: 4.099 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:04] iteration      134/     194 | consumed samples:         1072 | elapsed time per iteration (ms): 3490.0 | learning rate: 5.519081E-06 | global batch size:     8 | lm loss: 2.186304E-02 | loss scale: 1.0 | grad norm: 2.660 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:08] iteration      135/     194 | consumed samples:         1080 | elapsed time per iteration (ms): 3494.8 | learning rate: 5.382433E-06 | global batch size:     8 | lm loss: 3.920323E-02 | loss scale: 1.0 | grad norm: 2.988 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:11] iteration      136/     194 | consumed samples:         1088 | elapsed time per iteration (ms): 3494.0 | learning rate: 5.247260E-06 | global batch size:     8 | lm loss: 5.035672E-02 | loss scale: 1.0 | grad norm: 2.664 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:15] iteration      137/     194 | consumed samples:         1096 | elapsed time per iteration (ms): 3490.5 | learning rate: 5.113602E-06 | global batch size:     8 | lm loss: 5.130748E-02 | loss scale: 1.0 | grad norm: 2.180 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:18] iteration      138/     194 | consumed samples:         1104 | elapsed time per iteration (ms): 3491.3 | learning rate: 4.981498E-06 | global batch size:     8 | lm loss: 4.065849E-02 | loss scale: 1.0 | grad norm: 1.014 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:22] iteration      139/     194 | consumed samples:         1112 | elapsed time per iteration (ms): 3490.1 | learning rate: 4.850985E-06 | global batch size:     8 | lm loss: 8.386352E-02 | loss scale: 1.0 | grad norm: 3.527 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:25] iteration      140/     194 | consumed samples:         1120 | elapsed time per iteration (ms): 3495.2 | learning rate: 4.722101E-06 | global batch size:     8 | lm loss: 2.821279E-02 | loss scale: 1.0 | grad norm: 1.270 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:29] iteration      141/     194 | consumed samples:         1128 | elapsed time per iteration (ms): 3495.1 | learning rate: 4.594883E-06 | global batch size:     8 | lm loss: 3.900418E-02 | loss scale: 1.0 | grad norm: 1.204 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:32] iteration      142/     194 | consumed samples:         1136 | elapsed time per iteration (ms): 3488.5 | learning rate: 4.469368E-06 | global batch size:     8 | lm loss: 1.510169E-02 | loss scale: 1.0 | grad norm: 1.627 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:36] iteration      143/     194 | consumed samples:         1144 | elapsed time per iteration (ms): 3494.1 | learning rate: 4.345591E-06 | global batch size:     8 | lm loss: 1.250589E-01 | loss scale: 1.0 | grad norm: 3.385 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:39] iteration      144/     194 | consumed samples:         1152 | elapsed time per iteration (ms): 3491.1 | learning rate: 4.223590E-06 | global batch size:     8 | lm loss: 3.244946E-02 | loss scale: 1.0 | grad norm: 3.425 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:43] iteration      145/     194 | consumed samples:         1160 | elapsed time per iteration (ms): 3492.5 | learning rate: 4.103399E-06 | global batch size:     8 | lm loss: 6.187712E-02 | loss scale: 1.0 | grad norm: 3.450 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:46] iteration      146/     194 | consumed samples:         1168 | elapsed time per iteration (ms): 3493.8 | learning rate: 3.985052E-06 | global batch size:     8 | lm loss: 4.026829E-02 | loss scale: 1.0 | grad norm: 2.146 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:50] iteration      147/     194 | consumed samples:         1176 | elapsed time per iteration (ms): 3484.3 | learning rate: 3.868584E-06 | global batch size:     8 | lm loss: 5.935747E-02 | loss scale: 1.0 | grad norm: 3.216 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:53] iteration      148/     194 | consumed samples:         1184 | elapsed time per iteration (ms): 3494.3 | learning rate: 3.754028E-06 | global batch size:     8 | lm loss: 3.190168E-02 | loss scale: 1.0 | grad norm: 2.159 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:44:57] iteration      149/     194 | consumed samples:         1192 | elapsed time per iteration (ms): 3491.5 | learning rate: 3.641417E-06 | global batch size:     8 | lm loss: 3.473822E-02 | loss scale: 1.0 | grad norm: 1.821 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:00] iteration      150/     194 | consumed samples:         1200 | elapsed time per iteration (ms): 3487.4 | learning rate: 3.530784E-06 | global batch size:     8 | lm loss: 3.705357E-02 | loss scale: 1.0 | grad norm: 1.806 | number of skipped iterations:   0 | number of nan iterations:   0 |
+saving checkpoint at iteration     150 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8 in torch format
+  successfully saved checkpoint at iteration     150 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8
+(min, max) time across ranks (ms):
+    save-checkpoint ................................: (7120.82, 7120.82)
+ [2026-10-29 15:45:11] iteration      151/     194 | consumed samples:         1208 | elapsed time per iteration (ms): 3492.2 | learning rate: 3.422161E-06 | global batch size:     8 | lm loss: 6.434844E-02 | loss scale: 1.0 | grad norm: 2.987 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:14] iteration      152/     194 | consumed samples:         1216 | elapsed time per iteration (ms): 3495.4 | learning rate: 3.315579E-06 | global batch size:     8 | lm loss: 4.907158E-02 | loss scale: 1.0 | grad norm: 2.710 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:18] iteration      153/     194 | consumed samples:         1224 | elapsed time per iteration (ms): 3493.8 | learning rate: 3.211069E-06 | global batch size:     8 | lm loss: 4.288557E-02 | loss scale: 1.0 | grad norm: 2.687 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:21] iteration      154/     194 | consumed samples:         1232 | elapsed time per iteration (ms): 3488.3 | learning rate: 3.108660E-06 | global batch size:     8 | lm loss: 5.911607E-02 | loss scale: 1.0 | grad norm: 1.401 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:25] iteration      155/     194 | consumed samples:         1240 | elapsed time per iteration (ms): 3497.2 | learning rate: 3.008383E-06 | global batch size:     8 | lm loss: 4.924051E-02 | loss scale: 1.0 | grad norm: 1.728 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:28] iteration      156/     194 | consumed samples:         1248 | elapsed time per iteration (ms): 3496.2 | learning rate: 2.910267E-06 | global batch size:     8 | lm loss: 3.098293E-02 | loss scale: 1.0 | grad norm: 1.277 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:32] iteration      157/     194 | consumed samples:         1256 | elapsed time per iteration (ms): 3492.3 | learning rate: 2.814339E-06 | global batch size:     8 | lm loss: 3.369264E-02 | loss scale: 1.0 | grad norm: 2.765 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:35] iteration      158/     194 | consumed samples:         1264 | elapsed time per iteration (ms): 3496.7 | learning rate: 2.720627E-06 | global batch size:     8 | lm loss: 2.370724E-02 | loss scale: 1.0 | grad norm: 1.077 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:39] iteration      159/     194 | consumed samples:         1272 | elapsed time per iteration (ms): 3458.8 | learning rate: 2.629158E-06 | global batch size:     8 | lm loss: 3.938084E-02 | loss scale: 1.0 | grad norm: 0.938 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:42] iteration      160/     194 | consumed samples:         1280 | elapsed time per iteration (ms): 3489.8 | learning rate: 2.539960E-06 | global batch size:     8 | lm loss: 5.747661E-02 | loss scale: 1.0 | grad norm: 2.994 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:46] iteration      161/     194 | consumed samples:         1288 | elapsed time per iteration (ms): 3492.9 | learning rate: 2.453056E-06 | global batch size:     8 | lm loss: 6.060140E-02 | loss scale: 1.0 | grad norm: 5.357 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:49] iteration      162/     194 | consumed samples:         1296 | elapsed time per iteration (ms): 3491.1 | learning rate: 2.368473E-06 | global batch size:     8 | lm loss: 5.455295E-02 | loss scale: 1.0 | grad norm: 1.528 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:53] iteration      163/     194 | consumed samples:         1304 | elapsed time per iteration (ms): 3494.4 | learning rate: 2.286235E-06 | global batch size:     8 | lm loss: 3.378320E-02 | loss scale: 1.0 | grad norm: 1.884 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:45:56] iteration      164/     194 | consumed samples:         1312 | elapsed time per iteration (ms): 3496.5 | learning rate: 2.206366E-06 | global batch size:     8 | lm loss: 4.611822E-02 | loss scale: 1.0 | grad norm: 4.498 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:00] iteration      165/     194 | consumed samples:         1320 | elapsed time per iteration (ms): 3491.6 | learning rate: 2.128888E-06 | global batch size:     8 | lm loss: 1.276704E-01 | loss scale: 1.0 | grad norm: 3.896 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:03] iteration      166/     194 | consumed samples:         1328 | elapsed time per iteration (ms): 3459.9 | learning rate: 2.053824E-06 | global batch size:     8 | lm loss: 2.158541E-02 | loss scale: 1.0 | grad norm: 0.704 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:07] iteration      167/     194 | consumed samples:         1336 | elapsed time per iteration (ms): 3457.3 | learning rate: 1.981196E-06 | global batch size:     8 | lm loss: 2.183505E-02 | loss scale: 1.0 | grad norm: 0.912 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:10] iteration      168/     194 | consumed samples:         1344 | elapsed time per iteration (ms): 3505.6 | learning rate: 1.911024E-06 | global batch size:     8 | lm loss: 4.065452E-02 | loss scale: 1.0 | grad norm: 2.079 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:14] iteration      169/     194 | consumed samples:         1352 | elapsed time per iteration (ms): 3535.6 | learning rate: 1.843329E-06 | global batch size:     8 | lm loss: 6.281768E-02 | loss scale: 1.0 | grad norm: 3.595 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:17] iteration      170/     194 | consumed samples:         1360 | elapsed time per iteration (ms): 3501.6 | learning rate: 1.778131E-06 | global batch size:     8 | lm loss: 4.930839E-02 | loss scale: 1.0 | grad norm: 1.808 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:21] iteration      171/     194 | consumed samples:         1368 | elapsed time per iteration (ms): 3508.1 | learning rate: 1.715447E-06 | global batch size:     8 | lm loss: 2.984085E-02 | loss scale: 1.0 | grad norm: 2.059 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:24] iteration      172/     194 | consumed samples:         1376 | elapsed time per iteration (ms): 3471.5 | learning rate: 1.655297E-06 | global batch size:     8 | lm loss: 3.614780E-02 | loss scale: 1.0 | grad norm: 0.803 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:28] iteration      173/     194 | consumed samples:         1384 | elapsed time per iteration (ms): 3493.0 | learning rate: 1.597697E-06 | global batch size:     8 | lm loss: 5.705933E-02 | loss scale: 1.0 | grad norm: 3.102 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:31] iteration      174/     194 | consumed samples:         1392 | elapsed time per iteration (ms): 3494.6 | learning rate: 1.542664E-06 | global batch size:     8 | lm loss: 3.391473E-02 | loss scale: 1.0 | grad norm: 1.476 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:35] iteration      175/     194 | consumed samples:         1400 | elapsed time per iteration (ms): 3496.8 | learning rate: 1.490215E-06 | global batch size:     8 | lm loss: 2.765777E-02 | loss scale: 1.0 | grad norm: 1.928 | number of skipped iterations:   0 | number of nan iterations:   0 |
+saving checkpoint at iteration     175 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8 in torch format
+  successfully saved checkpoint at iteration     175 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8
+(min, max) time across ranks (ms):
+    save-checkpoint ................................: (7068.49, 7068.49)
+ [2026-10-29 15:46:45] iteration      176/     194 | consumed samples:         1408 | elapsed time per iteration (ms): 3493.0 | learning rate: 1.440363E-06 | global batch size:     8 | lm loss: 4.934703E-02 | loss scale: 1.0 | grad norm: 3.344 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:49] iteration      177/     194 | consumed samples:         1416 | elapsed time per iteration (ms): 3511.0 | learning rate: 1.393124E-06 | global batch size:     8 | lm loss: 3.937937E-02 | loss scale: 1.0 | grad norm: 2.021 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:52] iteration      178/     194 | consumed samples:         1424 | elapsed time per iteration (ms): 3492.5 | learning rate: 1.348511E-06 | global batch size:     8 | lm loss: 2.580990E-02 | loss scale: 1.0 | grad norm: 1.887 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:56] iteration      179/     194 | consumed samples:         1432 | elapsed time per iteration (ms): 3496.7 | learning rate: 1.306537E-06 | global batch size:     8 | lm loss: 6.122420E-02 | loss scale: 1.0 | grad norm: 3.404 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:46:59] iteration      180/     194 | consumed samples:         1440 | elapsed time per iteration (ms): 3603.7 | learning rate: 1.267214E-06 | global batch size:     8 | lm loss: 3.437509E-02 | loss scale: 1.0 | grad norm: 1.617 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:03] iteration      181/     194 | consumed samples:         1448 | elapsed time per iteration (ms): 3673.6 | learning rate: 1.230554E-06 | global batch size:     8 | lm loss: 1.898165E-02 | loss scale: 1.0 | grad norm: 1.265 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:07] iteration      182/     194 | consumed samples:         1456 | elapsed time per iteration (ms): 3604.1 | learning rate: 1.196566E-06 | global batch size:     8 | lm loss: 4.317588E-02 | loss scale: 1.0 | grad norm: 1.707 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:10] iteration      183/     194 | consumed samples:         1464 | elapsed time per iteration (ms): 3548.3 | learning rate: 1.165262E-06 | global batch size:     8 | lm loss: 3.295770E-02 | loss scale: 1.0 | grad norm: 1.138 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:14] iteration      184/     194 | consumed samples:         1472 | elapsed time per iteration (ms): 3517.5 | learning rate: 1.136649E-06 | global batch size:     8 | lm loss: 1.344398E-02 | loss scale: 1.0 | grad norm: 1.364 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:17] iteration      185/     194 | consumed samples:         1480 | elapsed time per iteration (ms): 3502.3 | learning rate: 1.110736E-06 | global batch size:     8 | lm loss: 4.846219E-02 | loss scale: 1.0 | grad norm: 1.198 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:21] iteration      186/     194 | consumed samples:         1488 | elapsed time per iteration (ms): 3512.7 | learning rate: 1.087531E-06 | global batch size:     8 | lm loss: 3.074009E-02 | loss scale: 1.0 | grad norm: 2.304 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:24] iteration      187/     194 | consumed samples:         1496 | elapsed time per iteration (ms): 3529.0 | learning rate: 1.067040E-06 | global batch size:     8 | lm loss: 3.137470E-02 | loss scale: 1.0 | grad norm: 1.977 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:28] iteration      188/     194 | consumed samples:         1504 | elapsed time per iteration (ms): 3533.8 | learning rate: 1.049269E-06 | global batch size:     8 | lm loss: 9.487846E-02 | loss scale: 1.0 | grad norm: 4.608 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:31] iteration      189/     194 | consumed samples:         1512 | elapsed time per iteration (ms): 3521.0 | learning rate: 1.034224E-06 | global batch size:     8 | lm loss: 5.213760E-02 | loss scale: 1.0 | grad norm: 1.396 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:35] iteration      190/     194 | consumed samples:         1520 | elapsed time per iteration (ms): 3511.9 | learning rate: 1.021908E-06 | global batch size:     8 | lm loss: 4.541592E-02 | loss scale: 1.0 | grad norm: 2.824 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:38] iteration      191/     194 | consumed samples:         1528 | elapsed time per iteration (ms): 3525.7 | learning rate: 1.012325E-06 | global batch size:     8 | lm loss: 5.790300E-02 | loss scale: 1.0 | grad norm: 2.246 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:42] iteration      192/     194 | consumed samples:         1536 | elapsed time per iteration (ms): 3519.9 | learning rate: 1.005479E-06 | global batch size:     8 | lm loss: 7.767022E-02 | loss scale: 1.0 | grad norm: 2.922 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:45] iteration      193/     194 | consumed samples:         1544 | elapsed time per iteration (ms): 3496.9 | learning rate: 1.001370E-06 | global batch size:     8 | lm loss: 2.531360E-02 | loss scale: 1.0 | grad norm: 0.943 | number of skipped iterations:   0 | number of nan iterations:   0 |
+ [2026-10-29 15:47:49] iteration      194/     194 | consumed samples:         1552 | elapsed time per iteration (ms): 3506.3 | learning rate: 1.000000E-06 | global batch size:     8 | lm loss: 3.887871E-02 | loss scale: 1.0 | grad norm: 1.157 | number of skipped iterations:   0 | number of nan iterations:   0 |
+[after training is done] datetime: 2026-10-29 15:47:49 
+saving checkpoint at iteration     194 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8 in torch format
+  successfully saved checkpoint at iteration     194 to /tmp/lab5_full_course_20261029/实验五/运行/checkpoints_train_lr2e-5_gbs8

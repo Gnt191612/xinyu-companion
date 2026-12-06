@@ -1,0 +1,14 @@
+[
+  {
+    "原路径": "/home/ma-user/work/资料回收_20261025/优先回收.zip",
+    "临时副本": "/tmp/已本机验收重复归档_0.zip",
+    "本机完整副本已验SHA及CRC": true,
+    "SHA": "f090c52ae805e53a7aa64ce28502c4755ecfbe7eb4629e8ca95a50c5f825a11b"
+  },
+  {
+    "原路径": "/home/ma-user/work/lab5_auto_20261027/正式训练成果回收包.zip",
+    "临时副本": "/tmp/已本机验收重复归档_1.zip",
+    "本机完整副本已验SHA及CRC": true,
+    "SHA": "d5d93f91117b196b179e4916d19f556bd1f4592becaf40895fdd3f06d353a2ca"
+  }
+]

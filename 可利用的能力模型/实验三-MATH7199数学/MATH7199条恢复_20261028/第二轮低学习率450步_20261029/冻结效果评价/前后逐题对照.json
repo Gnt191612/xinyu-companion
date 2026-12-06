@@ -1,0 +1,208 @@
+{
+  "上一轮正确": 11,
+  "本轮正确": 11,
+  "总数": 28,
+  "上一轮截断": 4,
+  "本轮截断": 2,
+  "由错变对": 0,
+  "由对变错": 0,
+  "限制": "固定开发集已经多次使用，不代表未见保留集或Math500；1B和7B各自高于77%仍是验收门槛",
+  "逐条": [
+    {
+      "sample_id": "math_train_prealgebra_19",
+      "上一轮正确": true,
+      "本轮正确": true,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_geometry_226",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": true,
+      "本轮截断": true
+    },
+    {
+      "sample_id": "math_train_intermediate_algebra_472",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": true,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_prealgebra_1194",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_prealgebra_910",
+      "上一轮正确": true,
+      "本轮正确": true,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_intermediate_algebra_787",
+      "上一轮正确": true,
+      "本轮正确": true,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_intermediate_algebra_47",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_geometry_844",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_algebra_1053",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_prealgebra_561",
+      "上一轮正确": true,
+      "本轮正确": true,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_precalculus_589",
+      "上一轮正确": true,
+      "本轮正确": true,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_counting_and_probability_532",
+      "上一轮正确": true,
+      "本轮正确": true,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_intermediate_algebra_79",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_algebra_836",
+      "上一轮正确": true,
+      "本轮正确": true,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_number_theory_238",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_intermediate_algebra_421",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": true,
+      "本轮截断": true
+    },
+    {
+      "sample_id": "math_train_number_theory_594",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": true,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_algebra_853",
+      "上一轮正确": true,
+      "本轮正确": true,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_intermediate_algebra_879",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_intermediate_algebra_83",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_algebra_21",
+      "上一轮正确": true,
+      "本轮正确": true,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_algebra_1374",
+      "上一轮正确": true,
+      "本轮正确": true,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_intermediate_algebra_758",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_geometry_722",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_prealgebra_889",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_counting_and_probability_223",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_intermediate_algebra_519",
+      "上一轮正确": true,
+      "本轮正确": true,
+      "上一轮截断": false,
+      "本轮截断": false
+    },
+    {
+      "sample_id": "math_train_algebra_1454",
+      "上一轮正确": false,
+      "本轮正确": false,
+      "上一轮截断": false,
+      "本轮截断": false
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "总数": 28,
+  "正确数": 11,
+  "截断数": 4,
+  "逐条": [
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "invalid_generation": "达到生成上限且未结束，按失败计入总分母"
+    },
+    {
+      "correct": false,
+      "invalid_generation": "达到生成上限且未结束，按失败计入总分母"
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "invalid_generation": "达到生成上限且未结束，按失败计入总分母"
+    },
+    {
+      "correct": false,
+      "invalid_generation": "达到生成上限且未结束，按失败计入总分母"
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": true,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    },
+    {
+      "correct": false,
+      "gold_parsed": true,
+      "prediction_parsed": true
+    }
+  ]
+}

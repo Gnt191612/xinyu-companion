@@ -1,0 +1,17 @@
+{
+  "平台": "本机CUDA补充实验",
+  "设备": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.6.0+cu124",
+  "transformers": "4.53.2",
+  "权重目录": "C:\\Users\\37966\\Desktop\\Homework\\高级人工智能\\共享资源\\models\\openPangu-1B-CUDA兼容",
+  "精度": "bfloat16",
+  "注意力": "sdpa",
+  "模型参数数": 1155912192,
+  "CUDA版本": "12.4",
+  "模型规模": "1b",
+  "量化": "无",
+  "输入输出共享权重": true,
+  "显式关闭共享": false,
+  "训练检查点": null,
+  "LoRA适配器": null
+}
