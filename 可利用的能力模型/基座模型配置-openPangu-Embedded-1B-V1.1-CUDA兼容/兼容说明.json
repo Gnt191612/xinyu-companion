@@ -1,0 +1,10 @@
+{
+  "权重SHA256": "65e70c8ed758083a0735a5e1c8d82be3ebcaa71436fc9d02ea5593640e68896c",
+  "权重变化": false,
+  "原始目录": "C:\\Users\\37966\\Desktop\\Homework\\高级人工智能\\实验三\\models\\openPangu-Embedded-1B-V1.1",
+  "兼容目录": "C:\\Users\\37966\\Desktop\\Homework\\高级人工智能\\共享资源\\models\\openPangu-1B-CUDA兼容",
+  "修改": "替换无条件torch_npu初始化块；SentencePiece由读取路径改为读取相同文件字节，兼容Windows中文路径",
+  "原代码SHA256": "f15eaf322af8a0b0f16b26795eb68af836179413d3dbfa4dc44505db6c8b0d6f",
+  "兼容代码SHA256": "9ac3a23df8b8bae3de75fa8329cd7d7f405b7311710859d607200f13d38ec2be",
+  "平台限制": "CUDA实测不能冒充昇腾910B或MindSpeed验证"
+}

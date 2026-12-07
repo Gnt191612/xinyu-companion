@@ -1,0 +1,94 @@
+{
+  "A_原样data": {
+    "正确": 3,
+    "解析失败": 17,
+    "总数": 20,
+    "准确率": 0.15,
+    "样例": [
+      {
+        "gold": "正向",
+        "pred": null,
+        "raw": "not like the title, but he was"
+      },
+      {
+        "gold": "负向",
+        "pred": null,
+        "raw": "realize that. The plot is so bad"
+      },
+      {
+        "gold": "正向",
+        "pred": "正向",
+        "raw": "正向"
+      }
+    ]
+  },
+  "B_系统约束": {
+    "正确": 2,
+    "解析失败": 18,
+    "总数": 20,
+    "准确率": 0.1,
+    "样例": [
+      {
+        "gold": "正向",
+        "pred": null,
+        "raw": "movie was about the boys who were the"
+      },
+      {
+        "gold": "负向",
+        "pred": null,
+        "raw": "is a complete joke. The plot is"
+      },
+      {
+        "gold": "正向",
+        "pred": "正向",
+        "raw": "正向"
+      }
+    ]
+  },
+  "C_直接问答": {
+    "正确": 2,
+    "解析失败": 18,
+    "总数": 20,
+    "准确率": 0.1,
+    "样例": [
+      {
+        "gold": "正向",
+        "pred": null,
+        "raw": "nik, the first human space mission,"
+      },
+      {
+        "gold": "负向",
+        "pred": null,
+        "raw": "'s not clear why. The plot is"
+      },
+      {
+        "gold": "正向",
+        "pred": "正向",
+        "raw": "正向"
+      }
+    ]
+  },
+  "D_带选项": {
+    "正确": 3,
+    "解析失败": 17,
+    "总数": 20,
+    "准确率": 0.15,
+    "样例": [
+      {
+        "gold": "正向",
+        "pred": null,
+        "raw": "but he was forced to accept it."
+      },
+      {
+        "gold": "负向",
+        "pred": null,
+        "raw": "the plot being so convoluted and"
+      },
+      {
+        "gold": "正向",
+        "pred": "正向",
+        "raw": "正向"
+      }
+    ]
+  }
+}

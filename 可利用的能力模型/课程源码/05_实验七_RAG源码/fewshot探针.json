@@ -1,0 +1,47 @@
+{
+  "shots": [
+    "yes",
+    "Chief of Protocol",
+    "Animorphs"
+  ],
+  "results": {
+    "zero-shot": {
+      "EM": 0.15,
+      "F1": 0.2633,
+      "耗时秒": 4.1,
+      "样例": [
+        {
+          "pred": "Baseball Digest",
+          "gold": "Adventist World"
+        },
+        {
+          "pred": "76",
+          "gold": "5320 km"
+        },
+        {
+          "pred": "Wendigo",
+          "gold": "Wendigo"
+        }
+      ]
+    },
+    "3-shot": {
+      "EM": 0.0,
+      "F1": 0.0975,
+      "耗时秒": 12.0,
+      "样例": [
+        {
+          "pred": "答案：Adventist World",
+          "gold": "Adventist World"
+        },
+        {
+          "pred": "The A12 is a major road in England that ",
+          "gold": "5320 km"
+        },
+        {
+          "pred": "答案：Wendigo psychosis",
+          "gold": "Wendigo"
+        }
+      ]
+    }
+  }
+}

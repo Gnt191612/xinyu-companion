@@ -1,0 +1,10 @@
+{
+  "steps": 40,
+  "accum": 16,
+  "eff_batch": 16,
+  "maxlen": 256,
+  "lr": 0.0002,
+  "trainable": 7241728,
+  "peak_gib": 9.13,
+  "samples": 1207
+}

@@ -1,0 +1,42 @@
+{
+  "zero-shot+抽取": {
+    "EM": 0.15,
+    "F1": 0.2633,
+    "未抽取EM": 0.15,
+    "耗时秒": 4.0,
+    "样例": [
+      {
+        "抽取后": "Baseball Digest",
+        "gold": "Adventist World"
+      },
+      {
+        "抽取后": "76",
+        "gold": "5320 km"
+      },
+      {
+        "抽取后": "Wendigo",
+        "gold": "Wendigo"
+      }
+    ]
+  },
+  "3-shot+抽取": {
+    "EM": 0.05,
+    "F1": 0.1644,
+    "未抽取EM": 0.0,
+    "耗时秒": 10.7,
+    "样例": [
+      {
+        "抽取后": "Adventist World",
+        "gold": "Adventist World"
+      },
+      {
+        "抽取后": "The A12 is a major road in England that ",
+        "gold": "5320 km"
+      },
+      {
+        "抽取后": "Wendigo psychosis",
+        "gold": "Wendigo"
+      }
+    ]
+  }
+}

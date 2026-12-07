@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 按步骤运行；默认只核验，不自动安装环境或启动计费资源。
 set -euo pipefail
-COURSE_ROOT="${COURSE_ROOT:-/home/ma-user/work/course_20242081650}"
+COURSE_ROOT="${COURSE_ROOT:-/home/ma-user/work/course}"
 MODEL_1B="${MODEL_1B:-/home/ma-user/work/lab3/models/openPangu-Embedded-1B-V1.1}"
 CODE_ROOT="$COURSE_ROOT/共享资源/训练工程/MindSpeed-LLM"
 RUN_ROOT="$COURSE_ROOT/实验五/运行"

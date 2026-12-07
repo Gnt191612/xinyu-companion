@@ -1,0 +1,63 @@
+{
+  "A_原v2b": {
+    "EM": 0.2,
+    "F1": 0.3686,
+    "耗时秒": 4.3,
+    "样例": [
+      {
+        "pred": "Adventist World",
+        "gold": "Adventist World"
+      },
+      {
+        "pred": "76",
+        "gold": "5320 km"
+      },
+      {
+        "pred": "Wendigo psychosis",
+        "gold": "Wendigo"
+      }
+    ]
+  },
+  "B_强调抽取": {
+    "EM": 0.1,
+    "F1": 0.1434,
+    "耗时秒": 10.5,
+    "样例": [
+      {
+        "pred": "Adventist World",
+        "gold": "Adventist World"
+      },
+      {
+        "pred": "76 kilometers",
+        "gold": "5320 km"
+      },
+      {
+        "pred": "Wendigo",
+        "gold": "Wendigo"
+      }
+    ]
+  },
+  "C_两步定位": {
+    "EM": 0.0,
+    "F1": 0.088,
+    "耗时秒": 20.1,
+    "样例": [
+      {
+        "pred": "The correct answer is: **Baseball Digest",
+        "gold": "Adventist World"
+      },
+      {
+        "pred": "The A12 is a main road in East Anglia, a",
+        "gold": "5320 km"
+      },
+      {
+        "pred": "The psychosis that shares a name with an",
+        "gold": "Wendigo"
+      }
+    ]
+  },
+  "D_前2段": {
+    "EM": 0.2,
+    "F1": 0.3388
+  }
+}
